@@ -1,4 +1,4 @@
-# Developmental Prostate Matrisome Reprogramming and TPT1-Associated Extracellular Matrix Remodelling in Prostate Cancer
+# Correlating TCTP expression with matrisome gene dynamics across prostate organogenesis, adult homeostasis, and malignant progression: a bioinformatic approach
 
 **Computational research repository | Developmental transcriptomics | Cancer-associated matrisome | Metastatic progression**
 
