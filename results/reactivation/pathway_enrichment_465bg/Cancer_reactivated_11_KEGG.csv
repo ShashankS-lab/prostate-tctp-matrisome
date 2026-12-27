@@ -1,0 +1,5 @@
+"category","subcategory","ID","Description","GeneRatio","BgRatio","pvalue","p.adjust","qvalue","geneID","Count"
+"Environmental Information Processing","Signaling molecules and interaction","hsa04512","ECM-receptor interaction","4/6","41/262",0.00620652492577316,0.0368890972438396,0.0238957714939852,"1280/7058/7059/1277",4
+"Cellular Processes","Cellular community - eukaryotes","hsa04510","Focal adhesion","4/6","43/262",0.00745830246118567,0.0368890972438396,0.0238957714939852,"1280/7058/7059/1277",4
+"Human Diseases","Infectious disease: viral","hsa05165","Human papillomavirus infection","4/6","47/262",0.0104790362097477,0.0368890972438396,0.0238957714939852,"1280/7058/7059/1277",4
+NA,NA,"hsa04518","Integrin signaling","4/6","48/262",0.011350491459643,0.0368890972438396,0.0238957714939852,"1280/7058/7059/1277",4

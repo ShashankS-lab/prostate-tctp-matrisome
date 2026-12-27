@@ -1,0 +1,17 @@
+name: prostate_ecm
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.3
+  - python=3.11
+  - r-remotes
+  - r-data.table
+  - r-r.utils
+  - bioconductor-hgu133plus2.db
+  - bioconductor-affy
+  - bioconductor-deseq2
+  - r-patchwork
+  - r-ggrepel
+  - bioconductor-geoquery
+  - bioconductor-enrichplot
+  - bioconductor-clusterprofiler

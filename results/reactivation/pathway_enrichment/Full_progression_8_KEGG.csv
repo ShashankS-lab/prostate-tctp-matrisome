@@ -1,0 +1,9 @@
+"category","subcategory","ID","Description","GeneRatio","BgRatio","pvalue","p.adjust","qvalue","geneID","Count"
+"Environmental Information Processing","Signaling molecules and interaction","hsa04512","ECM-receptor interaction","4/5","56/605",0.000309266032999661,0.00267166963641337,0.00131239911964166,"7059/1277/7058/1280",4
+"Cellular Processes","Cellular community - eukaryotes","hsa04510","Focal adhesion","4/5","58/605",0.00035622261818845,0.00267166963641337,0.00131239911964166,"7059/1277/7058/1280",4
+NA,NA,"hsa04518","Integrin signaling","4/5","69/605",0.00071439515709846,0.0035719757854923,0.00175465477182078,"7059/1277/7058/1280",4
+"Human Diseases","Infectious disease: viral","hsa05165","Human papillomavirus infection","4/5","84/605",0.00155962414878153,0.00584859055793072,0.0028729918530186,"7059/1277/7058/1280",4
+NA,NA,"hsa04820","Cytoskeleton in muscle cells","3/5","50/605",0.00473112646439959,0.0141933793931988,0.00697218636858888,"7059/1277/7058",3
+"Environmental Information Processing","Signal transduction","hsa04151","PI3K-Akt signaling pathway","4/5","124/605",0.00713103866735341,0.0178275966683835,0.00875741590727612,"7059/1277/7058/1280",4
+"Human Diseases","Infectious disease: parasitic","hsa05144","Malaria","2/5","21/605",0.0107854360769709,0.0231116487363661,0.0113530906073377,"7059/7058",2
+"Cellular Processes","Transport and catabolism","hsa04145","Phagocytosis","2/5","26/605",0.0164119876848716,0.0307724769091342,0.0151163044465922,"7059/7058",2

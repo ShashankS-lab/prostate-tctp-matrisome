@@ -1,0 +1,16 @@
+"Metric","Value","P_value"
+"Developmental matrisome genes",1118,NA
+"Developmental consensus genes",465,NA
+"High-confidence fetal-high/adult-suppressed candidates",52,NA
+"Primary cancer reactivated genes",11,NA
+"Strict primary cancer reactivated genes",3,NA
+"Complete progression genes",8,NA
+"Clinically consistent progression genes",7,NA
+"DMRS_vs_Gleason_rho",0.4774669,6.837895e-30
+"DMRS_vs_TPT1_rho",-0.2642364,1.893113e-09
+"DMRS_T_stage_P",NA,1.085186e-15
+"DMRS_N_stage_P",NA,1.579022e-08
+"DMRS_vs_Stromal_rho",0.424445642579383,2.4956367592335e-23
+"TPT1_vs_Stromal_rho",-0.195137533697545,1.08640654390085e-05
+"TPT1_vs_DMRS_unadjusted_rho",-0.264236371877758,1.89311307443073e-09
+"TPT1_vs_DMRS_stromal_adjusted_rho",-0.20428098959967,4.03241711488915e-06

@@ -1,0 +1,1062 @@
+"Annotated Gene","Annotated Matrisome Division","Annotated Matrisome Category","EPF_count","EPF_TPM","CAF_count","CAF_TPM","log2_EPF_vs_CAF"
+"A2M","Matrisome-associated","ECM Regulators",0,0,5942,151.9816442,-7.25721474850766
+"A2ML1","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ABI3BP","Core matrisome","ECM Glycoproteins",8,0.324927348,0,0,0.405913252088064
+"ACAN","Core matrisome","Proteoglycans",1978,40.65080962,85,1.144348236,4.27973341990112
+"ADAM10","Matrisome-associated","ECM Regulators",2849,131.8034339,998,30.24552892,2.08757078378874
+"ADAM11","Matrisome-associated","ECM Regulators",3,0.123813042,9,0.243323478,-0.145799645951878
+"ADAM12","Matrisome-associated","ECM Regulators",635,16.52537276,574,9.785562567,0.700343701928894
+"ADAM15","Matrisome-associated","ECM Regulators",789,48.31195746,1667,66.86665485,-0.460765381989056
+"ADAM17","Matrisome-associated","ECM Regulators",729,37.27584508,133,4.455002757,2.81078240006297
+"ADAM18","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAM19","Matrisome-associated","ECM Regulators",6451,180.8340453,4279,78.5763423,1.19221085200273
+"ADAM2","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAM20","Matrisome-associated","ECM Regulators",5,0.325349218,8,0.341009216,-0.0169466047352167
+"ADAM21","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAM22","Matrisome-associated","ECM Regulators",20,0.382071511,0,0,0.466832265433808
+"ADAM23","Matrisome-associated","ECM Regulators",217,12.92572976,14,0.546285584,3.17087423131678
+"ADAM28","Matrisome-associated","ECM Regulators",7,0.345765368,0,0,0.428426900342144
+"ADAM29","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAM30","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAM32","Matrisome-associated","ECM Regulators",2,0.13324166,3,0.130926531,0.00295033408261634
+"ADAM33","Matrisome-associated","ECM Regulators",367,18.9470663,549,18.56712329,0.0277449086419755
+"ADAM7","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAM8","Matrisome-associated","ECM Regulators",10,0.550363537,9,0.324480445,0.227180002008597
+"ADAM9","Matrisome-associated","ECM Regulators",12358,547.8622972,2917,84.71416193,2.67883874499155
+"ADAMDEC1","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAMTS1","Matrisome-associated","ECM Regulators",2505,97.84903975,8617,220.4962954,-1.16398371307106
+"ADAMTS10","Matrisome-associated","ECM Regulators",95,4.073430573,19,0.53368707,1.72595745594594
+"ADAMTS12","Matrisome-associated","ECM Regulators",342,12.54195624,108,2.594533586,1.91355967348938
+"ADAMTS13","Matrisome-associated","ECM Regulators",21,0.728086846,12,0.272547061,0.441456712138423
+"ADAMTS14","Matrisome-associated","ECM Regulators",186,6.415711156,161,3.637928016,0.677104623200691
+"ADAMTS15","Matrisome-associated","ECM Regulators",42,1.344318208,11,0.23064383,0.929755127596844
+"ADAMTS16","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAMTS17","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAMTS18","Matrisome-associated","ECM Regulators",0,0,6,0.120763284,-0.164481599230088
+"ADAMTS19","Matrisome-associated","ECM Regulators",337,12.03074793,218,5.098184948,1.09546808239995
+"ADAMTS2","Matrisome-associated","ECM Regulators",355,9.122295086,1202,20.23376015,-1.06882343381132
+"ADAMTS20","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAMTS3","Matrisome-associated","ECM Regulators",100,3.120491301,33,0.674579723,1.29901730421595
+"ADAMTS4","Matrisome-associated","ECM Regulators",0,0,25,0.686820271,-0.754306264111384
+"ADAMTS5","Matrisome-associated","ECM Regulators",800,15.04087787,456,5.616223816,1.27767315394945
+"ADAMTS6","Matrisome-associated","ECM Regulators",470,11.74838355,69,1.129862815,2.58148191584014
+"ADAMTS7","Matrisome-associated","ECM Regulators",143,4.732154008,606,13.13686762,-1.30231321336099
+"ADAMTS8","Matrisome-associated","ECM Regulators",3,0.148791977,161,5.230949183,-2.43933437220639
+"ADAMTS9","Matrisome-associated","ECM Regulators",35,0.869615033,100,1.627628782,-0.491020233907187
+"ADAMTSL1","Matrisome-associated","ECM Regulators",1001,22.74345655,14,0.208375567,4.29638915273681
+"ADAMTSL2","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAMTSL3","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ADAMTSL4","Matrisome-associated","ECM Regulators",45,1.901692291,36,0.996613118,0.539339727307176
+"ADAMTSL5","Matrisome-associated","ECM Regulators",49,3.115882105,59,2.457725157,0.251378459844287
+"ADIPOQ","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"AEBP1","Core matrisome","ECM Glycoproteins",730,32.49761151,237,6.911515637,2.08203222185732
+"AGRN","Core matrisome","ECM Glycoproteins",3374,83.67068823,946,15.36794387,2.37098951296766
+"AGT","Matrisome-associated","ECM Regulators",9,0.633504468,59,2.720542725,-1.18754268539257
+"AMBN","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"AMBP","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"AMELX","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"AMELY","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"AMH","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"ANGPT1","Matrisome-associated","Secreted Factors",1195,50.04647977,215,5.898484682,2.88746007438456
+"ANGPT2","Matrisome-associated","Secreted Factors",3,0.103479212,0,0,0.142059451523282
+"ANGPT4","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"ANGPTL1","Matrisome-associated","Secreted Factors",23,1.178377068,26,0.872622005,0.218193984014474
+"ANGPTL2","Matrisome-associated","Secreted Factors",360,18.30991077,1239,41.28111317,-1.13067186255957
+"ANGPTL3","Matrisome-associated","Secreted Factors",13,1.110900774,0,0,1.07785876427359
+"ANGPTL4","Matrisome-associated","Secreted Factors",16,1.527482951,70,4.377748374,-1.08930089224008
+"ANGPTL5","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"ANGPTL6","Matrisome-associated","Secreted Factors",0,0,9,0.57679588,-0.656995911890197
+"ANGPTL7","Matrisome-associated","Secreted Factors",3,0.243532176,0,0,0.314443837313627
+"ANXA1","Matrisome-associated","ECM-affiliated Proteins",6086,790.3317166,3381,287.6199457,1.45511157783786
+"ANXA10","Matrisome-associated","ECM-affiliated Proteins",0,0,10,0.822475581,-0.86589948428817
+"ANXA11","Matrisome-associated","ECM-affiliated Proteins",2289,152.327503,5088,221.8073837,-0.539180541003951
+"ANXA13","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"ANXA2","Matrisome-associated","ECM-affiliated Proteins",13053,1308.721756,12122,796.1733381,0.716294986420029
+"ANXA3","Matrisome-associated","ECM-affiliated Proteins",127,14.26002809,3,0.22066542,3.64401789572378
+"ANXA4","Matrisome-associated","ECM-affiliated Proteins",637,54.02753373,1466,81.45280551,-0.583414912925094
+"ANXA5","Matrisome-associated","ECM-affiliated Proteins",15574,1769.484994,25401,1890.574929,-0.0954433094932444
+"ANXA6","Matrisome-associated","ECM-affiliated Proteins",8762,511.0229153,13115,501.0739068,0.0283086297934554
+"ANXA7","Matrisome-associated","ECM-affiliated Proteins",2259,186.2086357,1843,99.51883622,0.897181112878969
+"ANXA8","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"ANXA8L1","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"ANXA9","Matrisome-associated","ECM-affiliated Proteins",32,3.187280764,44,2.870908732,0.113341364101218
+"AR","Matrisome-associated","Secreted Factors",546,9.152477573,448,4.919493726,0.778286142843923
+"AREG","Matrisome-associated","Secreted Factors",0,0,9,0.43259691,-0.518632735385274
+"ARG1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"ARTN","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"ASPN","Core matrisome","Proteoglycans",33,2.375307099,0,0,1.75501877032599
+"ASTL","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ATF1","Matrisome-associated","Secreted Factors",376,27.26938177,163,7.7441083,1.69285715815736
+"ATF2","Matrisome-associated","Secreted Factors",912,34.14831064,294,7.211375032,2.09775961643993
+"ATR","Matrisome-associated","ECM Regulators",973,21.42404296,172,2.480923675,2.68750432735226
+"BCAN","Core matrisome","Proteoglycans",3,0.134574077,0,0,0.182150806481955
+"BDNF","Matrisome-associated","Secreted Factors",1655,38.90181535,989,15.22875949,1.29790165801579
+"BGLAP","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"BGN","Core matrisome","Proteoglycans",907,67.4219428,209,10.17739495,2.61387508227593
+"BMP1","Matrisome-associated","ECM Regulators",1182,50.77792721,909,25.5810132,0.961941114485522
+"BMP10","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"BMP15","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"BMP2","Matrisome-associated","Secreted Factors",122,7.036301724,402,15.18822573,-1.01034123494807
+"BMP3","Matrisome-associated","Secreted Factors",4,0.126735266,0,0,0.172148584459559
+"BMP4","Matrisome-associated","Secreted Factors",466,40.83962935,693,39.78556008,0.0368116072999947
+"BMP5","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"BMP6","Matrisome-associated","Secreted Factors",18,1.053188426,36,1.379851786,-0.213005694117188
+"BMP7","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"BMP8A","Matrisome-associated","Secreted Factors",3,0.096876113,26,0.550003134,-0.498870543212513
+"BMP8B","Matrisome-associated","Secreted Factors",2,0.096302679,0,0,0.132646168011927
+"BMPER","Core matrisome","ECM Glycoproteins",5,0.180555559,31,0.733329102,-0.554079661783063
+"BSPH1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"BTC","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"C15orf44","Core matrisome","ECM Glycoproteins",495,31.3014712,453,18.76523985,0.708634412997046
+"C17orf58","Matrisome-associated","ECM Regulators",84,9.757481009,72,5.478823267,0.73153658458413
+"C1QA","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"C1QB","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"C1QC","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"C1QL1","Matrisome-associated","ECM-affiliated Proteins",1,0.121116669,17,1.34880512,-1.06699059812243
+"C1QL2","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"C1QL3","Matrisome-associated","ECM-affiliated Proteins",0,0,26,1.241202419,-1.16427295482755
+"C1QL4","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"C1QTNF1","Matrisome-associated","ECM-affiliated Proteins",171,10.25294574,924,36.29283434,-1.72859573698107
+"C1QTNF2","Matrisome-associated","ECM-affiliated Proteins",39,2.9559137,32,1.588815573,0.611718761985014
+"C1QTNF3","Matrisome-associated","ECM-affiliated Proteins",6,0.284905913,0,0,0.361662722206767
+"C1QTNF4","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"C1QTNF5","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"C1QTNF6","Matrisome-associated","ECM-affiliated Proteins",63,3.898339654,196,7.944957233,-0.868781769815764
+"C1QTNF7","Matrisome-associated","ECM-affiliated Proteins",18,0.675790466,0,0,0.744841771614417
+"C1QTNF8","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"C1QTNF9","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"C1QTNF9B","Matrisome-associated","Secreted Factors",4,0.725249515,0,0,0.786805027410323
+"C7","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"C8orf84","Core matrisome","ECM Glycoproteins",6,0.287006325,4706,147.4648475,-6.8499584259748
+"CABP1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CAP2","Matrisome-associated","ECM Regulators",1360,81.62471253,411,16.1592405,2.26758764929146
+"CBLN1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CBLN2","Matrisome-associated","Secreted Factors",3,0.188329306,0,0,0.248934686559222
+"CBLN3","Matrisome-associated","Secreted Factors",14,1.085089612,40,2.030925196,-0.539648858012502
+"CBLN4","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCBE1","Matrisome-associated","Secreted Factors",854,24.78441742,180,3.422076513,2.5437035565485
+"CCL1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL11","Matrisome-associated","Secreted Factors",7,1.374837865,117,15.05343712,-2.7569812923371
+"CCL13","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL14","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL15","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL16","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL17","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL18","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL19","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL2","Matrisome-associated","Secreted Factors",1200,291.8473952,2283,363.7280995,-0.316672290418648
+"CCL20","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL21","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL22","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL23","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL24","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL25","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL26","Matrisome-associated","Secreted Factors",7,2.262855916,0,0,1.70613528106697
+"CCL27","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL28","Matrisome-associated","Secreted Factors",4,0.890563743,7,1.020938132,-0.0962086638158604
+"CCL3","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL3L1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL3L3","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL4","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL4L1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL4L2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL5","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CCL7","Matrisome-associated","Secreted Factors",4,0.902732937,15,2.217618941,-0.757920396793759
+"CCL8","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CD109","Matrisome-associated","ECM Regulators",861,16.5473583,80,1.007191084,3.12800398114942
+"CD209","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CDCP2","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"CELA1","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CELA2A","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CELA2B","Matrisome-associated","ECM Regulators",5,0.984154949,0,0,0.988524694789821
+"CELA3A","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CELA3B","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CFC1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CFC1B","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CHAD","Core matrisome","Proteoglycans",0,0,0,0,0
+"CHADL","Core matrisome","Proteoglycans",9,0.64550929,12,0.563816265,0.0734631531559873
+"CHRD","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CHRDL1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CHRDL2","Matrisome-associated","Secreted Factors",0,0,13,0.922025515,-0.942627488098988
+"CILP","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"CILP2","Core matrisome","ECM Glycoproteins",6,0.259597528,15,0.425144855,-0.17814573431741
+"CLC","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CLC","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLCF1","Matrisome-associated","Secreted Factors",48,4.419868307,190,11.46088248,-1.20107654144108
+"CLEC10A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC11A","Matrisome-associated","ECM-affiliated Proteins",544,70.24250315,464,39.24780985,0.82382792855724
+"CLEC12A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC12B","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC14A","Matrisome-associated","ECM-affiliated Proteins",5,0.383118945,0,0,0.467925230228659
+"CLEC17A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC18A","Matrisome-associated","ECM-affiliated Proteins",0,0,6,0.362657846,-0.446423356826459
+"CLEC18B","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC18C","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC19A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC1A","Matrisome-associated","ECM-affiliated Proteins",9,0.919097826,5,0.334491896,0.524137710359946
+"CLEC1B","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC2A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC2B","Matrisome-associated","ECM-affiliated Proteins",12,1.069725242,106,6.190036776,-1.79655988856737
+"CLEC2D","Matrisome-associated","ECM-affiliated Proteins",461,15.40411562,244,5.340993347,1.37127704898733
+"CLEC2L","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC3A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC3B","Matrisome-associated","ECM-affiliated Proteins",3,0.639700717,2,0.2793714,0.357997376246624
+"CLEC4A","Matrisome-associated","ECM-affiliated Proteins",0,0,4,0.371622846,-0.455883839377735
+"CLEC4C","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC4D","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC4E","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC4F","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC4G","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC4M","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC5A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC6A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC7A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"CLEC9A","Matrisome-associated","ECM-affiliated Proteins",3,0.325777054,0,0,0.406838188624539
+"CLGN","Matrisome-associated","ECM Regulators",175,11.26616783,68,2.867764253,1.66511282786497
+"CLK1","Matrisome-associated","ECM-affiliated Proteins",783,37.49381333,166,5.207176579,2.63261750381537
+"CLP1","Matrisome-associated","ECM-affiliated Proteins",260,25.58802867,158,10.18631106,1.24904246136924
+"CNTF","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"COCH","Core matrisome","ECM Glycoproteins",5,0.315189111,32,1.321440294,-0.819749916656069
+"COL10A1","Core matrisome","Collagens",9,0.496983292,0,0,0.582058119403504
+"COL11A1","Core matrisome","Collagens",3496,85.32184476,25,0.399691753,5.94654464672069
+"COL11A2","Core matrisome","Collagens",16,0.063271082,0,0,0.0885094602731752
+"COL12A1","Core matrisome","Collagens",24187,379.4950609,11287,116.0109584,1.70123407811129
+"COL13A1","Core matrisome","Collagens",133,7.70251051,87,3.300625705,1.01688507616522
+"COL14A1","Core matrisome","Collagens",2460,69.19345235,3943,72.65291372,-0.0694061375014561
+"COL15A1","Core matrisome","Collagens",7294,251.3061779,5635,127.1825982,0.976975114177658
+"COL16A1","Core matrisome","Collagens",3016,98.12532426,2339,49.85128482,0.96296945418571
+"COL17A1","Core matrisome","Collagens",3,0.097152408,0,0,0.133763947795056
+"COL18A1","Core matrisome","Collagens",2270,68.1769314,3629,71.39946003,-0.0656879184059851
+"COL19A1","Core matrisome","Collagens",22,0.458091699,0,0,0.544081453226242
+"COL1A1","Core matrisome","Collagens",107509,3295.376743,59329,1191.306866,1.46712554519389
+"COL1A2","Core matrisome","Collagens",169642,5695.751423,125884,2768.755103,1.04038103448324
+"COL20A1","Core matrisome","Collagens",0,0,0,0,0
+"COL21A1","Core matrisome","Collagens",43,1.872040535,0,0,1.52207611101013
+"COL22A1","Core matrisome","Collagens",0,0,0,0,0
+"COL23A1","Core matrisome","Collagens",0,0,0,0,0
+"COL24A1","Core matrisome","Collagens",20,0.559000011,0,0,0.640620938215072
+"COL25A1","Core matrisome","Collagens",0,0,0,0,0
+"COL27A1","Core matrisome","Collagens",213,6.931179608,85,1.811935949,1.49597172188006
+"COL28A1","Core matrisome","Collagens",0,0,0,0,0
+"COL2A1","Core matrisome","Collagens",0,0,0,0,0
+"COL3A1","Core matrisome","Collagens",42495,1406.243948,71796,1556.393642,-0.146261197887171
+"COL4A1","Core matrisome","Collagens",19219,534.5394815,13420,244.5107081,1.1252069885542
+"COL4A2","Core matrisome","Collagens",14582,422.9897655,16612,315.6683603,0.421056711945652
+"COL4A3","Core matrisome","Collagens",26,0.583370395,0,0,0.662998782021547
+"COL4A4","Core matrisome","Collagens",4,0.070273669,40,0.4603509,-0.448335327376439
+"COL4A5","Core matrisome","Collagens",1019,28.42856705,414,7.566194355,1.78049098013399
+"COL4A6","Core matrisome","Collagens",41,1.092982413,72,1.257355772,-0.109073624417644
+"COL5A1","Core matrisome","Collagens",10551,227.1691114,4700,66.29028414,1.76163338050224
+"COL5A2","Core matrisome","Collagens",27998,733.9879869,14225,244.2927532,1.58321605753608
+"COL5A3","Core matrisome","Collagens",109,3.207414219,140,2.698689717,0.185919580224161
+"COL6A1","Core matrisome","Collagens",18255,784.9650153,14308,403.0359275,0.959981511635141
+"COL6A2","Core matrisome","Collagens",17660,738.9176791,19829,543.5037405,0.442422810330611
+"COL6A3","Core matrisome","Collagens",82251,1397.059715,38718,430.807311,1.69496640834286
+"COL6A5","Core matrisome","Collagens",0,0,0,0,0
+"COL6A6","Core matrisome","Collagens",3,0.064347699,0,0,0.0899695245979299
+"COL7A1","Core matrisome","Collagens",2150,42.6002026,1849,23.99973698,0.802421922384527
+"COL8A1","Core matrisome","Collagens",1946,114.3770808,2008,77.31366249,0.559020741681972
+"COL8A2","Core matrisome","Collagens",52,2.125331875,5,0.13387201,1.46275159592507
+"COL9A1","Core matrisome","Collagens",0,0,0,0,0
+"COL9A2","Core matrisome","Collagens",6,0.385040629,0,0,0.469928297138791
+"COL9A3","Core matrisome","Collagens",6,0.43865192,0,0,0.524717576070547
+"COLEC10","Matrisome-associated","ECM-affiliated Proteins",406,43.3118329,5303,370.5941187,-3.06796375972548
+"COLEC11","Matrisome-associated","ECM-affiliated Proteins",0,0,2,0.099342418,-0.136640820142818
+"COLEC12","Matrisome-associated","ECM-affiliated Proteins",16,0.927504804,63,2.392396184,-0.815570210328069
+"COLQ","Core matrisome","ECM Glycoproteins",8,0.431788481,0,0,0.517818378110695
+"COMP","Core matrisome","ECM Glycoproteins",0,0,71,3.446112305,-2.15254439006987
+"CPAMD8","Matrisome-associated","ECM Regulators",3,0.091019541,0,0,0.125676941671901
+"CPN2","Matrisome-associated","ECM Regulators",0,0,4,0.15721561,-0.210657689422057
+"CRELD1","Core matrisome","ECM Glycoproteins",164,10.30958498,215,8.853850017,0.198786570691781
+"CRELD2","Core matrisome","ECM Glycoproteins",453,52.25319149,650,49.11615285,0.0875923184541962
+"CRHBP","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CRIM1","Core matrisome","ECM Glycoproteins",11913,385.723457,4844,102.7437492,1.8982778614427
+"CRISPLD1","Core matrisome","ECM Glycoproteins",172,7.218318459,34,0.934722883,2.08671629686991
+"CRISPLD2","Core matrisome","ECM Glycoproteins",103,4.077691298,3149,81.66691432,-4.02506544375548
+"CRLF1","Matrisome-associated","Secreted Factors",3,0.302120294,455,30.01693931,-4.57412169060108
+"CRLF3","Matrisome-associated","Secreted Factors",177,10.93385774,98,3.965724998,1.26498421182087
+"CRNN","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CSF1","Matrisome-associated","Secreted Factors",575,21.25394243,1897,45.9341149,-1.07657601121845
+"CSF2","Matrisome-associated","Secreted Factors",1,0.231433126,0,0,0.300338283210161
+"CSF3","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CSH1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CSH2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CSHL1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CSPG4","Matrisome-associated","ECM-affiliated Proteins",1214,26.60475926,459,6.589458068,1.86284824198971
+"CSPG5","Matrisome-associated","ECM-affiliated Proteins",1,0.070144789,0,0,0.0978060043279456
+"CST1","Matrisome-associated","ECM Regulators",0,0,23,3.6016855,-2.202162386627
+"CST11","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CST2","Matrisome-associated","ECM Regulators",0,0,7,1.200411406,-1.13777328643481
+"CST3","Matrisome-associated","ECM Regulators",1193,279.6622958,2508,385.1388891,-0.460284594270675
+"CST4","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CST5","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CST6","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CST7","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CST8","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CST9","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CST9L","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CSTA","Matrisome-associated","ECM Regulators",4,0.878718276,18,2.590350541,-0.934375964272889
+"CSTB","Matrisome-associated","ECM Regulators",768,148.4323433,948,120.0250864,0.304186316277694
+"CSTL1","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CTF1","Matrisome-associated","Secreted Factors",42,4.585546964,75,5.364132355,-0.188265276380507
+"CTGF","Core matrisome","ECM Glycoproteins",7859,609.3827797,4451,226.087655,1.42646498100444
+"CTHRC1","Core matrisome","ECM Glycoproteins",3329,401.857865,768,60.73181547,2.70618479626568
+"CTSA","Matrisome-associated","ECM Regulators",1626,129.2229028,2511,130.7260174,-0.0165571194504979
+"CTSB","Matrisome-associated","ECM Regulators",11464,522.1163802,14099,420.6450841,0.311102811076647
+"CTSC","Matrisome-associated","ECM Regulators",9235,220.0929631,10159,158.6048941,0.470148217274613
+"CTSD","Matrisome-associated","ECM Regulators",2639,225.8315282,4734,265.3809859,-0.231869927423236
+"CTSE","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CTSF","Matrisome-associated","ECM Regulators",86,7.757721104,185,10.93210529,-0.446221201354754
+"CTSG","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"CTSH","Matrisome-associated","ECM Regulators",10,1.223400697,344,27.56915992,-3.68361873761983
+"CTSK","Matrisome-associated","ECM Regulators",158,15.85892296,200,13.15052116,0.252657183874412
+"CTSL1","Matrisome-associated","ECM Regulators",1605,170.1215757,1246,86.51646545,0.967395294194341
+"CTSL2","Matrisome-associated","ECM Regulators",7,0.278642643,0,0,0.354613113938573
+"CTSO","Matrisome-associated","ECM Regulators",309,19.13998503,286,11.60500986,0.67606536427921
+"CTSS","Matrisome-associated","ECM Regulators",24,1.061650861,8,0.231823163,0.743004872351669
+"CTSW","Matrisome-associated","ECM Regulators",3,0.42054399,4,0.367321656,0.0550908380662454
+"CTSZ","Matrisome-associated","ECM Regulators",1329,160.9640531,1106,87.75167431,0.867827410099866
+"CX3CL1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CXCL1","Matrisome-associated","Secreted Factors",69,10.72333212,707,71.97744831,-2.6380680223825
+"CXCL10","Matrisome-associated","Secreted Factors",3,0.448211357,0,0,0.534272169716603
+"CXCL11","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CXCL12","Matrisome-associated","Secreted Factors",801,27.52964015,267,6.011400267,2.02468704711882
+"CXCL13","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CXCL14","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CXCL2","Matrisome-associated","Secreted Factors",1,0.151018291,12,1.187154279,-0.926144230064984
+"CXCL3","Matrisome-associated","Secreted Factors",2,0.315134438,69,7.12215346,-2.62665200102397
+"CXCL5","Matrisome-associated","Secreted Factors",6,0.44347031,0,0,0.529541433825178
+"CXCL6","Matrisome-associated","Secreted Factors",10,1.095087423,50,3.586866079,-1.1304983408085
+"CXCL9","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"CYR61","Core matrisome","ECM Glycoproteins",2764,218.9924596,2655,137.8008874,0.664437283613342
+"DCN","Core matrisome","Proteoglycans",2889,209.1905481,9340,443.0347159,-1.07897467970111
+"DDX26B","Core matrisome","ECM Glycoproteins",83,3.918665617,25,0.773208267,1.47190498671127
+"DHH","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"DMBT1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"DMP1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"DPT","Core matrisome","ECM Glycoproteins",0,0,41,2.82378523,-1.93500149394749
+"DSP","Core matrisome","ECM Glycoproteins",2920,54.5211727,45,0.550416212,5.16231057370382
+"DSPP","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"DTL","Matrisome-associated","Secreted Factors",233,9.594350822,136,3.668554272,1.18224742838892
+"EBI3","Matrisome-associated","Secreted Factors",11,1.757629762,4,0.418688537,0.958870883630863
+"ECM1","Core matrisome","ECM Glycoproteins",678,55.21096029,515,27.47256455,0.981279017864262
+"ECM2","Core matrisome","ECM Glycoproteins",21,0.98000901,31,0.947695534,0.0237388239791849
+"EDA","Matrisome-associated","Secreted Factors",4,0.130419959,3,0.064076929,0.0872563872620046
+"EDIL3","Core matrisome","ECM Glycoproteins",2090,127.6734221,530,21.20930557,2.53447790193166
+"EFEMP1","Core matrisome","ECM Glycoproteins",873,51.26124049,1658,63.7757773,-0.309713053293444
+"EFEMP2","Core matrisome","ECM Glycoproteins",2775,243.785365,3965,228.1834809,0.0950142449112321
+"EGF","Matrisome-associated","Secreted Factors",43,1.399252221,22,0.468971657,0.707778268529926
+"EGFL6","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"EGFL7","Matrisome-associated","Secreted Factors",123,8.698336098,99,4.586301843,0.795843723079314
+"EGFL8","Matrisome-associated","Secreted Factors",7,0.138095887,0,0,0.18662211289202
+"EGFLAM","Core matrisome","ECM Glycoproteins",22,0.732426256,22,0.47980003,0.227391709488001
+"EGLN1","Matrisome-associated","ECM Regulators",787,20.14629108,392,6.573592909,1.48135486475437
+"EGLN2","Matrisome-associated","ECM Regulators",13,0.998636383,26,1.308379547,-0.207864430649028
+"EGLN3","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ELANE","Matrisome-associated","ECM Regulators",0,0,7,0.901607701,-0.927219650931907
+"ELFN1","Matrisome-associated","ECM-affiliated Proteins",15,0.728253622,0,0,0.789314949186804
+"ELFN2","Matrisome-associated","ECM-affiliated Proteins",254,5.519130594,69,0.98216038,1.71760587803103
+"ELN","Core matrisome","ECM Glycoproteins",97,5.053764079,1158,39.52284104,-2.74283096628855
+"ELSPBP1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"EMCN","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"EMID1","Core matrisome","ECM Glycoproteins",3,0.264575248,0,0,0.338652886496183
+"EMID2","Core matrisome","Collagens",0,0,0,0,0
+"EMILIN1","Core matrisome","ECM Glycoproteins",3617,167.1206734,3789,114.6839492,0.539308431532984
+"EMILIN2","Core matrisome","ECM Glycoproteins",20,0.906335762,399,11.84481776,-2.75231227375866
+"EMILIN3","Core matrisome","ECM Glycoproteins",1,0.047471911,0,0,0.0669115571424383
+"EPGN","Matrisome-associated","Secreted Factors",6,1.28695398,0,0,1.19342733492589
+"EPO","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"EPO","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"EPYC","Core matrisome","Proteoglycans",0,0,0,0,0
+"EREG","Matrisome-associated","Secreted Factors",520,20.41292175,24,0.617176577,3.72693254382754
+"ESM1","Core matrisome","Proteoglycans",17,1.478446654,0,0,1.30943620662429
+"EYS","Core matrisome","ECM Glycoproteins",18,0.235890504,2,0.017169764,0.280990447898361
+"F10","Matrisome-associated","ECM Regulators",73,8.634293788,53,4.106541325,0.915832437656003
+"F12","Matrisome-associated","ECM Regulators",1,0.088578744,7,0.406185039,-0.369340679388266
+"F13A1","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"F13B","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"F2","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"F7","Matrisome-associated","ECM Regulators",3,0.174408003,0,0,0.231933704568518
+"F9","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"FAM20A","Matrisome-associated","ECM Regulators",140,5.500540765,1285,33.07324789,-2.39000783014584
+"FAM20B","Matrisome-associated","ECM Regulators",1425,43.53967037,827,16.55282594,1.34338756325149
+"FAM20C","Matrisome-associated","ECM Regulators",519,33.91702404,3732,159.7674791,-2.2029730908472
+"FAM5B","Matrisome-associated","Secreted Factors",0,0,9,0.301042706,-0.379668318491696
+"FAM5C","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FASLG","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FBLN1","Core matrisome","ECM Glycoproteins",3108,116.254048,4015,98.38049193,0.238603141926108
+"FBLN2","Core matrisome","ECM Glycoproteins",11,0.428386932,76,1.938891416,-1.04088521614269
+"FBLN5","Core matrisome","ECM Glycoproteins",975,67.27426071,2895,130.8546779,-0.949535063263222
+"FBLN7","Core matrisome","ECM Glycoproteins",12,0.94828188,2,0.103533899,0.820071475700041
+"FBN1","Core matrisome","ECM Glycoproteins",25797,400.7413481,5526,56.23441714,2.81131209621283
+"FBN2","Core matrisome","ECM Glycoproteins",12249,207.5099887,6524,72.40168785,1.50623135492564
+"FBN3","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"FCN1","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"FCN2","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"FCN3","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"FGA","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"FGB","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"FGF1","Matrisome-associated","Secreted Factors",361,14.13462851,65,1.667196999,2.50445697234481
+"FGF10","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF11","Matrisome-associated","Secreted Factors",13,0.869898728,9,0.394515635,0.423196027554836
+"FGF12","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF13","Matrisome-associated","Secreted Factors",38,1.999898648,238,8.205361393,-1.61756060151871
+"FGF14","Matrisome-associated","Secreted Factors",10,0.600777128,18,0.708406051,-0.09387845379051
+"FGF16","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF17","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF18","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF19","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF2","Matrisome-associated","Secreted Factors",2487,66.69999023,2015,35.40147864,0.895158571240477
+"FGF20","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF21","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF22","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF23","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF3","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF4","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF5","Matrisome-associated","Secreted Factors",1128,38.02735275,193,4.262267171,2.89072920451463
+"FGF6","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF7","Matrisome-associated","Secreted Factors",931,42.97241573,3470,104.9218474,-1.26832949200513
+"FGF8","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGF9","Matrisome-associated","Secreted Factors",2,0.080209715,11,0.288992137,-0.25493203460344
+"FGFBP1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGFBP2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FGFBP3","Matrisome-associated","Secreted Factors",20,1.417121712,7,0.324916348,0.867388846259167
+"FGG","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"FGL1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"FGL2","Core matrisome","ECM Glycoproteins",22,0.93646909,2071,57.74936748,-4.92307294080492
+"FIGF","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FLG","Matrisome-associated","Secreted Factors",27,0.384814081,18,0.16805679,0.245581880815861
+"FLG2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"FLT3LG","Matrisome-associated","Secreted Factors",7,1.106810291,95,9.840000495,-2.36323250579777
+"FMOD","Core matrisome","Proteoglycans",286,17.40088781,2940,117.1788066,-2.68312405485713
+"FN1","Core matrisome","ECM Glycoproteins",186603,3777.281413,33785,448.0030902,3.07293288091815
+"FNDC1","Core matrisome","ECM Glycoproteins",0,0,10,0.181670305,-0.240827568772444
+"FNDC7","Core matrisome","ECM Glycoproteins",2,0.118741832,0,0,0.161877149213889
+"FNDC8","Core matrisome","ECM Glycoproteins",9,1.20669744,0,0,1.14188883544691
+"FRAS1","Core matrisome","ECM Glycoproteins",86,0.944336676,186,1.337943323,-0.265961902437105
+"FREM1","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"FREM2","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"FREM3","Matrisome-associated","ECM-affiliated Proteins",0,0,4,0.071878132,-0.100140886808964
+"FRZB","Matrisome-associated","Secreted Factors",23,1.510128327,3,0.129033845,1.15267238757498
+"FST","Matrisome-associated","Secreted Factors",1106,95.77338128,1699,96.3783393,-0.00899062606647273
+"FSTL1","Matrisome-associated","Secreted Factors",32247,1525.644229,23858,739.4253806,1.04393763947158
+"FSTL3","Matrisome-associated","Secreted Factors",830,60.05187293,2128,100.8594173,-0.738471909702469
+"GAS6","Core matrisome","ECM Glycoproteins",8068,375.5454595,6600,201.2504814,0.89668091220496
+"GDF1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"GDF10","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"GDF11","Matrisome-associated","Secreted Factors",411,17.52779964,518,14.47143853,0.260084212788398
+"GDF15","Matrisome-associated","Secreted Factors",678,102.646377,757,75.07687325,0.446139829410985
+"GDF2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"GDF3","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"GDF5","Matrisome-associated","Secreted Factors",232,17.68720135,25,1.248554517,3.0549807548308
+"GDF6","Matrisome-associated","Secreted Factors",852,41.82304864,93,2.99057988,3.4237171990975
+"GDF7","Matrisome-associated","Secreted Factors",2,0.182221669,8,0.47748131,-0.321639311388055
+"GDF9","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"GDNF","Matrisome-associated","Secreted Factors",17,0.753102916,26,0.754527586,-0.00117193898032014
+"GH1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"GH2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"GIP","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"GLDN","Core matrisome","ECM Glycoproteins",37,1.322442481,54,1.264343831,0.0365498244795413
+"GPC1","Matrisome-associated","ECM-affiliated Proteins",4132,203.6573832,4994,161.2444409,0.335041667291471
+"GPC2","Matrisome-associated","ECM-affiliated Proteins",24,1.722037948,0,0,1.44468717963022
+"GPC3","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"GPC4","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"GPC5","Matrisome-associated","ECM-affiliated Proteins",0,0,13,0.537207922,-0.620312316460442
+"GPC6","Matrisome-associated","ECM-affiliated Proteins",542,13.86480596,498,8.345266661,0.669592894911153
+"GREM1","Matrisome-associated","ECM-affiliated Proteins",60427,2652.990681,6972,200.5203416,3.71916592712638
+"GRIP1","Matrisome-associated","ECM-affiliated Proteins",35,1.256645281,15,0.352803013,0.738227883007329
+"GRP","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"HABP2","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"HAPLN1","Core matrisome","Proteoglycans",15,0.582540627,24,0.610579991,-0.0253377783214309
+"HAPLN2","Core matrisome","Proteoglycans",0,0,0,0,0
+"HAPLN3","Core matrisome","Proteoglycans",151,14.4917726,105,6.601311534,1.02718196120907
+"HAPLN4","Core matrisome","Proteoglycans",0,0,0,0,0
+"HBEGF","Matrisome-associated","Secreted Factors",126,9.707824617,21,1.059905236,2.37801554022331
+"HCFC1","Matrisome-associated","Secreted Factors",1111,23.95453702,1333,18.8278287,0.331775437860078
+"HCFC2","Matrisome-associated","Secreted Factors",713,22.58662206,294,6.101062189,1.7318620722489
+"HGF","Matrisome-associated","Secreted Factors",1766,74.89216999,4027,111.8725947,-0.572672292893778
+"HGFAC","Matrisome-associated","Secreted Factors",1,0.08914377,0,0,0.123194406374071
+"HHIP","Matrisome-associated","Secreted Factors",136,6.950154847,6,0.2008645,2.72690958718839
+"HMCN1","Core matrisome","ECM Glycoproteins",1353,13.49694047,845,5.521926365,1.15237839875973
+"HMSD","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"HPSE","Matrisome-associated","ECM Regulators",8,0.307923735,35,0.882505843,-0.525375923024004
+"HPSE2","Matrisome-associated","ECM Regulators",0,0,24,0.646366417,-0.719285459185079
+"HPX","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"HRG","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"HRG","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"HRNR","Matrisome-associated","Secreted Factors",2,0.037758496,11,0.13604223,-0.13054572186283
+"HSPG2","Core matrisome","Proteoglycans",3755,47.74563538,1014,8.446135746,2.36747687458502
+"HTRA1","Matrisome-associated","ECM Regulators",1385,118.6886226,1467,82.35420831,0.521959075012001
+"HTRA3","Matrisome-associated","ECM Regulators",115,8.212509987,380,17.77698203,-1.02729901812148
+"HTRA4","Matrisome-associated","ECM Regulators",7,0.602713282,0,0,0.680516357099283
+"HYAL1","Matrisome-associated","ECM Regulators",2,0.124349763,31,1.262621051,-1.00890407963279
+"HYAL2","Matrisome-associated","ECM Regulators",622,46.8304402,1025,50.55429835,-0.108163648593203
+"HYAL3","Matrisome-associated","ECM Regulators",27,2.46865883,85,5.091111426,-0.812327549043866
+"HYAL4","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"IBSP","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"IFNA1","Matrisome-associated","Secreted Factors",4,0.842062589,0,0,0.881322081682158
+"IFNA10","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA13","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA14","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA16","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA17","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA21","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA4","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA5","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA6","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA7","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNA8","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNB1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNE","Matrisome-associated","Secreted Factors",0,0,9,0.726668893,-0.787991457374836
+"IFNG","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IFNK","Matrisome-associated","Secreted Factors",8,1.274912306,0,0,1.18581093294326
+"IFNW1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IGF1","Matrisome-associated","Secreted Factors",7,0.162749555,43,0.654917496,-0.509218907206913
+"IGF2","Matrisome-associated","Secreted Factors",6,0.172886601,0,0,0.230063535034434
+"IGFALS","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"IGFBP1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"IGFBP2","Core matrisome","ECM Glycoproteins",1928,245.1150503,336,27.98327834,3.08604018889967
+"IGFBP3","Core matrisome","ECM Glycoproteins",2318,160.0618237,1012,45.77740901,1.78373071574134
+"IGFBP4","Core matrisome","ECM Glycoproteins",5156,418.9250082,12778,680.1154305,-0.697767607498765
+"IGFBP5","Core matrisome","ECM Glycoproteins",35279,1027.298037,116641,2224.988611,-1.11418774233341
+"IGFBP6","Core matrisome","ECM Glycoproteins",1351,254.0817078,4854,598.0179078,-1.2316396880675
+"IGFBP7","Core matrisome","ECM Glycoproteins",7451,1027.836334,3107,280.7676209,1.86843575821544
+"IGFBPL1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"IGSF10","Core matrisome","ECM Glycoproteins",4,0.08270172,0,0,0.114635840962815
+"IHH","Matrisome-associated","Secreted Factors",1,0.087680986,0,0,0.121255479931303
+"IL10","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL11","Matrisome-associated","Secreted Factors",227,17.51921232,3950,199.7018926,-3.43795957855837
+"IL12A","Matrisome-associated","Secreted Factors",1,0.125900903,7,0.57732884,-0.486403610024308
+"IL12B","Matrisome-associated","Secreted Factors",3,0.23222199,0,0,0.301262187057124
+"IL13","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL15","Matrisome-associated","Secreted Factors",24,1.551120628,28,1.185464981,0.223190856253332
+"IL16","Matrisome-associated","Secreted Factors",10,0.217835736,46,0.656422297,-0.443750975065534
+"IL17A","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL17B","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL17C","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL17D","Matrisome-associated","Secreted Factors",15,1.46433372,16,1.023210889,0.28455093220684
+"IL17F","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL18","Matrisome-associated","Secreted Factors",24,3.801395017,159,16.49777021,-1.86564554870436
+"IL19","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL1A","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL1B","Matrisome-associated","Secreted Factors",0,0,41,3.25734371,-2.08995356855405
+"IL1F10","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL1RN","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL20","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL21","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL22","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL23A","Matrisome-associated","Secreted Factors",2,0.348704421,0,0,0.431574205156579
+"IL24","Matrisome-associated","Secreted Factors",1,0.091801417,118,7.096231202,-2.89054001468587
+"IL25","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL26","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL27","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL3","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL34","Matrisome-associated","Secreted Factors",18,1.705868578,0,0,1.43609177040388
+"IL4","Matrisome-associated","Secreted Factors",2,0.394516837,0,0,0.479765353161323
+"IL5","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IL6","Matrisome-associated","Secreted Factors",12,1.841300712,68,6.835161084,-1.46341140681005
+"IL7","Matrisome-associated","Secreted Factors",25,2.187801102,93,5.331472127,-0.989979361489214
+"IL8","Matrisome-associated","Secreted Factors",33,3.516290391,21,1.465839617,0.873059285213441
+"IL9","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"IMPG1","Core matrisome","Proteoglycans",0,0,12,0.437009363,-0.523069461871562
+"IMPG2","Core matrisome","Proteoglycans",1,0.021752275,0,0,0.0310454556194615
+"INHA","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"INHBA","Matrisome-associated","Secreted Factors",1359,113.5155539,319,17.45512509,2.63345014207159
+"INHBB","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"INHBC","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"INHBE","Matrisome-associated","Secreted Factors",179,13.3442042,70,3.418487959,1.69884327355765
+"INS","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"INS-IGF2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"INSL3","Matrisome-associated","Secreted Factors",1,0.244845018,0,0,0.315966139336948
+"INSL5","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"INSL6","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"ISM1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"ISM2","Matrisome-associated","Secreted Factors",1,0.060760871,5,0.199017084,-0.176752751022401
+"ITIH1","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ITIH2","Matrisome-associated","ECM Regulators",1,0.05696927,4,0.149278415,-0.120794903232021
+"ITIH3","Matrisome-associated","ECM Regulators",4,0.239282191,0,0,0.30950473404962
+"ITIH4","Matrisome-associated","ECM Regulators",5,0.276690532,0,0,0.352408860157203
+"ITIH5","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ITIH6","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"ITLN1","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"ITLN2","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"KAL1","Core matrisome","ECM Glycoproteins",880,25.32055798,2,0.037697883,4.66473169223609
+"KAZALD1","Matrisome-associated","ECM Regulators",180,13.00775682,380,17.98911785,-0.438946942480503
+"KCP","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"KERA","Core matrisome","Proteoglycans",0,0,0,0,0
+"KITLG","Matrisome-associated","Secreted Factors",3011,100.5003556,664,14.51848462,2.70942519146199
+"KNG1","Matrisome-associated","ECM Regulators",4,0.21168075,0,0,0.277009631927494
+"KY","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"LAMA1","Core matrisome","ECM Glycoproteins",646,12.15305502,118,1.454224039,2.42205906924444
+"LAMA2","Core matrisome","ECM Glycoproteins",1596,29.91676699,1175,14.42832794,1.00280774558516
+"LAMA3","Core matrisome","ECM Glycoproteins",60,1.018643137,743,8.263347058,-2.19814767782932
+"LAMA4","Core matrisome","ECM Glycoproteins",781,18.979157,3441,54.77809484,-1.48120294704846
+"LAMA5","Core matrisome","ECM Glycoproteins",295,4.690541401,261,2.718553169,0.613824517416739
+"LAMB1","Core matrisome","ECM Glycoproteins",5720,177.7593261,6237,126.9721509,0.482188623742613
+"LAMB2","Core matrisome","ECM Glycoproteins",4679,146.3597351,4286,87.8247865,0.730308152096066
+"LAMB3","Core matrisome","ECM Glycoproteins",71,2.869616296,16,0.423625242,1.4426211001782
+"LAMB4","Core matrisome","ECM Glycoproteins",0,0,13,0.264110416,-0.338122483814389
+"LAMC1","Core matrisome","ECM Glycoproteins",16013,368.7617989,6219,93.81885847,1.96335025409294
+"LAMC2","Core matrisome","ECM Glycoproteins",159,4.441999933,66,1.207874256,1.30147892948628
+"LAMC3","Core matrisome","ECM Glycoproteins",0,0,10,0.195165983,-0.257210991613611
+"LEFTY1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"LEFTY2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"LEP","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"LEPRE1","Matrisome-associated","ECM Regulators",2824,165.233562,2525,96.78127108,0.765581622330845
+"LEPREL1","Matrisome-associated","ECM Regulators",2337,107.924373,628,18.99839145,2.44537094061875
+"LEPREL2","Matrisome-associated","ECM Regulators",1588,109.4045907,1804,81.41753454,0.421776949416598
+"LGALS1","Matrisome-associated","ECM-affiliated Proteins",21481,6993.836471,40467,8630.9451,-0.303395359482262
+"LGALS12","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"LGALS13","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"LGALS14","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"LGALS16","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"LGALS2","Matrisome-associated","ECM-affiliated Proteins",3,1.032244338,4,0.901607701,0.095854217727921
+"LGALS3","Matrisome-associated","ECM-affiliated Proteins",1581,140.7981277,946,55.18899844,1.33547889354981
+"LGALS4","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"LGALS7","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"LGALS8","Matrisome-associated","ECM-affiliated Proteins",637,17.3503714,473,8.439696913,0.958996818788959
+"LGALS9","Matrisome-associated","ECM-affiliated Proteins",0,0,17,1.14694313,-1.10228397640692
+"LGALS9B","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"LGALS9C","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"LGI1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"LGI2","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"LGI3","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"LGI4","Core matrisome","ECM Glycoproteins",1,0.062906857,0,0,0.0880151784007418
+"LIF","Matrisome-associated","Secreted Factors",1133,52.52303624,939,28.51555787,0.858684348857967
+"LMAN1","Matrisome-associated","ECM-affiliated Proteins",7522,282.69743,3116,76.7153634,1.86808134583893
+"LMAN1L","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"LOX","Matrisome-associated","ECM Regulators",5103,171.7146774,2136,47.0846628,1.84474198220157
+"LOXL1","Matrisome-associated","ECM Regulators",1335,102.7260185,1134,57.16215736,0.834625135262813
+"LOXL2","Matrisome-associated","ECM Regulators",5459,260.305471,3025,94.49132676,1.45229572313692
+"LOXL3","Matrisome-associated","ECM Regulators",307,17.87062675,334,12.7363282,0.458145924997214
+"LOXL4","Matrisome-associated","ECM Regulators",434,21.56055552,235,7.647763435,1.38340362948966
+"LPA","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"LRG1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"LTA","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"LTB","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"LTBP1","Core matrisome","ECM Glycoproteins",2886,82.59515756,3471,65.07426016,0.33933100736992
+"LTBP2","Core matrisome","ECM Glycoproteins",3806,80.83412012,1011,14.06609199,2.44139724620709
+"LTBP3","Core matrisome","ECM Glycoproteins",363,14.02552665,838,21.2105992,-0.563832755804304
+"LTBP4","Core matrisome","ECM Glycoproteins",342,11.40889666,1009,22.04982124,-0.893380718459503
+"LUM","Core matrisome","Proteoglycans",1962,168.4529097,2155,121.2057309,0.471572467094325
+"MASP1","Matrisome-associated","ECM Regulators",883,16.05153373,9542,113.6296348,-2.74900665131111
+"MASP2","Matrisome-associated","ECM Regulators",13,0.904548083,0,0,0.929448711230202
+"MATN1","Core matrisome","ECM Glycoproteins",3,0.14230418,0,0,0.191946871842558
+"MATN2","Core matrisome","ECM Glycoproteins",714,31.57642467,89,2.578404886,3.18643973534301
+"MATN3","Core matrisome","ECM Glycoproteins",109,7.666502279,20,0.921503806,2.17321401839058
+"MATN4","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"MBL2","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MBP","Core matrisome","Proteoglycans",295,7.767264644,62,1.069385134,2.08292462637893
+"MBP","Matrisome-associated","ECM-affiliated Proteins",295,7.767264644,62,1.069385134,2.08292462637893
+"MDK","Matrisome-associated","Secreted Factors",1320,199.5099872,989,97.92269728,1.01930061496965
+"MEGF10","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"MEGF11","Matrisome-associated","Secreted Factors",11,0.337914278,9,0.181114296,0.179837102929687
+"MEGF6","Matrisome-associated","Secreted Factors",134,3.272543416,0,0,2.0950951521073
+"MEGF8","Matrisome-associated","Secreted Factors",1097,18.1741272,739,8.020246945,1.08792207278822
+"MEGF9","Matrisome-associated","Secreted Factors",314,9.186143496,148,2.836362004,1.40879717984229
+"MEP1A","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MEP1B","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MEPE","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"MFAP1","Core matrisome","ECM Glycoproteins",635,55.92032344,376,21.69102928,1.32682180766576
+"MFAP2","Core matrisome","ECM Glycoproteins",471,72.88664963,12,1.216479215,5.05897197259903
+"MFAP3","Core matrisome","ECM Glycoproteins",1037,35.24073675,456,10.15143485,1.70038293171258
+"MFAP4","Core matrisome","ECM Glycoproteins",1317,122.0122283,2498,151.6025073,-0.310976929278657
+"MFAP5","Core matrisome","ECM Glycoproteins",26,1.638983377,12,0.49554011,0.81931565944783
+"MFGE8","Core matrisome","ECM Glycoproteins",3990,364.4460855,3013,180.2834632,1.0114112526658
+"MGP","Core matrisome","ECM Glycoproteins",396,48.84134515,1310,105.8425008,-1.10007073942732
+"MIF","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"MME","Matrisome-associated","ECM Regulators",513,15.45080849,37,0.730015254,3.24930182461483
+"MMP1","Matrisome-associated","ECM Regulators",525,46.41332207,554,32.08407199,0.519155668276569
+"MMP10","Matrisome-associated","ECM Regulators",0,0,66,4.465495333,-2.45035225199586
+"MMP11","Matrisome-associated","ECM Regulators",81,6.508480888,76,4.000410639,0.586474476550373
+"MMP12","Matrisome-associated","ECM Regulators",5,0.484208432,11,0.697832826,-0.194000705227115
+"MMP13","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MMP14","Matrisome-associated","ECM Regulators",7872,404.2243154,10144,341.2266603,0.243768591646171
+"MMP15","Matrisome-associated","ECM Regulators",14,0.573236432,51,1.367956512,-0.589907085037594
+"MMP16","Matrisome-associated","ECM Regulators",303,8.689427951,0,0,3.27641149364686
+"MMP17","Matrisome-associated","ECM Regulators",246,18.55982179,155,7.660670083,1.1753426690643
+"MMP19","Matrisome-associated","ECM Regulators",64,3.573202282,65,2.3773184,0.43732653663497
+"MMP2","Matrisome-associated","ECM Regulators",3495,165.223559,10632,329.2578418,-0.990467946979728
+"MMP20","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MMP21","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MMP23A","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MMP23B","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MMP24","Matrisome-associated","ECM Regulators",216,9.05649683,272,7.470879966,0.247544079882404
+"MMP25","Matrisome-associated","ECM Regulators",6,0.306969874,4,0.134060509,0.204728268159495
+"MMP26","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MMP27","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MMP28","Matrisome-associated","ECM Regulators",5,0.319063933,0,0,0.39951449149374
+"MMP3","Matrisome-associated","ECM Regulators",44,4.372921311,1213,78.97254849,-3.89572624872263
+"MMP7","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MMP8","Matrisome-associated","ECM Regulators",9,0.535037641,0,0,0.61827403267573
+"MMP9","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"MMRN1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"MMRN2","Core matrisome","ECM Glycoproteins",1,0.04347332,0,0,0.0613937134869518
+"MPI","Matrisome-associated","ECM Regulators",322,33.03181883,704,47.30920408,-0.505413825616374
+"MST1","Matrisome-associated","Secreted Factors",16,1.247018471,27,1.378519882,-0.0820521009636199
+"MST1P9","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"MSTN","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"MUC1","Matrisome-associated","ECM-affiliated Proteins",3,0.296531562,7,0.453256537,-0.164632071340704
+"MUC12","Matrisome-associated","ECM-affiliated Proteins",18,0.200364565,22,0.160423305,0.0488214611777525
+"MUC13","Matrisome-associated","ECM-affiliated Proteins",0,0,10,0.413811601,-0.499589885061131
+"MUC15","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MUC16","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MUC17","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MUC2","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MUC20","Matrisome-associated","ECM-affiliated Proteins",6,0.163991277,0,0,0.21908024666888
+"MUC21","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MUC22","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MUC4","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MUC5B","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MUC6","Matrisome-associated","ECM-affiliated Proteins",3,0.068102588,0,0,0.0950502201443796
+"MUC7","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MUCL1","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"MXRA5","Core matrisome","ECM Glycoproteins",2236,41.48542769,24,0.291696609,5.03962893046788
+"NAT6","Matrisome-associated","ECM Regulators",42,4.925984602,98,7.529501109,-0.525406483072754
+"NBN","Matrisome-associated","Secreted Factors",1510,59.36577696,459,11.82138225,2.23517907263404
+"NCAN","Core matrisome","Proteoglycans",0,0,0,0,0
+"NDNF","Core matrisome","ECM Glycoproteins",0,0,13,0.538891959,-0.62189194791929
+"NELL1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"NELL2","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"NGF","Matrisome-associated","Secreted Factors",3,0.519566264,20,2.269060372,-1.10521643250416
+"NGLY1","Matrisome-associated","ECM Regulators",369,23.43988682,129,5.368033542,1.94031776407317
+"NID1","Core matrisome","ECM Glycoproteins",2853,88.13446439,2958,59.86025105,0.550483081531091
+"NID2","Core matrisome","ECM Glycoproteins",11513,414.5113587,8580,202.3632219,1.03082912365273
+"NODAL","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"NOV","Matrisome-associated","ECM-affiliated Proteins",160,11.17570187,170,7.778576243,0.471946059300915
+"NOV","Core matrisome","ECM Glycoproteins",160,11.17570187,170,7.778576243,0.471946059300915
+"NPNT","Core matrisome","ECM Glycoproteins",0,0,11,0.276597165,-0.352303349048446
+"NRG1","Matrisome-associated","Secreted Factors",100,2.332755567,165,2.521445265,-0.0794521483057019
+"NRG2","Matrisome-associated","Secreted Factors",0,0,9,0.267509977,-0.341997103214236
+"NRG3","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"NRG4","Matrisome-associated","Secreted Factors",5,0.416494735,0,0,0.502325239341492
+"NRP1","Core matrisome","ECM Glycoproteins",3866,118.7615089,1808,36.38384976,1.6796772539685
+"NRP2","Core matrisome","ECM Glycoproteins",1084,25.513111,802,12.36530608,0.988213086097714
+"NRTN","Matrisome-associated","Secreted Factors",0,0,29,3.126226702,-2.04482308755167
+"NTF3","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"NTF4","Matrisome-associated","Secreted Factors",2,0.363713721,0,0,0.447540816912161
+"NTN1","Core matrisome","ECM Glycoproteins",3,0.091539303,6,0.119931693,-0.0370466636370365
+"NTN3","Core matrisome","ECM Glycoproteins",7,0.640344927,5,0.299627937,0.33590055098969
+"NTN4","Core matrisome","ECM Glycoproteins",2511,126.1925128,706,23.24277313,2.39138710553356
+"NTN5","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"NTNG1","Core matrisome","ECM Glycoproteins",9,0.470254539,5,0.1711421,0.328149809210798
+"NTNG2","Core matrisome","ECM Glycoproteins",71,4.173058962,238,9.163671152,-0.974332062078113
+"NYX","Core matrisome","Proteoglycans",0,0,0,0,0
+"OGFOD1","Matrisome-associated","ECM Regulators",899,54.08140006,759,29.9106862,0.833459548809777
+"OGFOD2","Matrisome-associated","ECM Regulators",115,10.04453145,246,14.0754833,-0.448872038241023
+"OGN","Core matrisome","Proteoglycans",0,0,0,0,0
+"OIT3","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"OMD","Core matrisome","Proteoglycans",0,0,0,0,0
+"OPTC","Core matrisome","Proteoglycans",0,0,0,0,0
+"OSM","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"OTOL1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"OVGP1","Matrisome-associated","ECM-affiliated Proteins",5,0.405162809,15,0.796245873,-0.354247544196278
+"P4HA1","Matrisome-associated","ECM Regulators",4657,281.0832198,1035,40.92280535,2.75031368120969
+"P4HA2","Matrisome-associated","ECM Regulators",1990,133.6536995,1321,58.1201989,1.18753083893705
+"P4HA3","Matrisome-associated","ECM Regulators",104,8.327104614,521,27.32717708,-1.6026856343137
+"P4HTM","Matrisome-associated","ECM Regulators",221,17.59429263,593,30.92648746,-0.779893971349664
+"PAMR1","Matrisome-associated","ECM Regulators",3351,218.5971048,4466,190.8468793,0.194903736406652
+"PAPLN","Core matrisome","ECM Glycoproteins",62,1.931056098,31,0.632501065,0.844336647339078
+"PAPPA","Matrisome-associated","ECM Regulators",4381,72.55407388,1641,17.80301252,1.96784142762628
+"PAPPA2","Matrisome-associated","ECM Regulators",76,1.794321023,0,0,1.48249777296122
+"PARM1","Matrisome-associated","ECM-affiliated Proteins",2,0.071893551,283,6.66411897,-2.8379583163083
+"PCOLCE","Core matrisome","ECM Glycoproteins",1498,167.9933057,1743,128.0483292,0.389054635578352
+"PCOLCE2","Core matrisome","ECM Glycoproteins",33,2.953337496,40,2.345068306,0.241035452263538
+"PCP2","Matrisome-associated","ECM Regulators",3,0.7719901,12,2.022870536,-0.770548648639803
+"PCSK5","Matrisome-associated","ECM Regulators",10,0.186677973,23,0.281266028,-0.110641565999721
+"PCSK6","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"PDF","Matrisome-associated","Secreted Factors",22,3.451511294,7,0.719417544,1.37237528415928
+"PDGFA","Matrisome-associated","Secreted Factors",242,15.66275413,2,0.084796734,3.94113023339193
+"PDGFB","Matrisome-associated","Secreted Factors",3,0.158806821,0,0,0.212640081776453
+"PDGFC","Matrisome-associated","Secreted Factors",1827,108.1525681,711,27.57174517,1.93368500962136
+"PDGFD","Matrisome-associated","Secreted Factors",239,10.87411116,189,5.633185305,0.840045789381337
+"PEMT","Matrisome-associated","ECM-affiliated Proteins",101,15.16460773,115,11.31107843,0.392881352654406
+"PF4","Matrisome-associated","Secreted Factors",0,0,11,2.750282314,-1.90699920298912
+"PF4V1","Matrisome-associated","Secreted Factors",0,0,20,3.212205574,-2.07457584789093
+"PGF","Matrisome-associated","Secreted Factors",14,1.330952407,13,0.809606915,0.365243200678329
+"PI3","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"PIK3IP1","Matrisome-associated","Secreted Factors",284,20.86360736,346,16.65112289,0.30877149181844
+"PLAC8","Matrisome-associated","ECM-affiliated Proteins",9,0.797986838,0,0,0.846382459772477
+"PLAT","Matrisome-associated","ECM Regulators",9139,523.2675252,29322,1099.803408,-1.07018175301934
+"PLAU","Matrisome-associated","ECM Regulators",4101,276.9699589,8160,361.0184709,-0.381134333628108
+"PLG","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"PLOD1","Matrisome-associated","ECM Regulators",4158,249.2262173,3105,121.9178266,1.02553879199726
+"PLOD2","Matrisome-associated","ECM Regulators",4209,188.3887879,1030,30.20019291,2.6017240692519
+"PLOD3","Matrisome-associated","ECM Regulators",1335,81.46997975,1789,71.51926615,0.185504727350283
+"PLXDC1","Matrisome-associated","ECM-affiliated Proteins",12,0.348704421,4,0.076143453,0.325703799067823
+"PLXDC2","Matrisome-associated","ECM-affiliated Proteins",37,2.591355101,331,15.18621575,-2.17216551678279
+"PLXNA1","Matrisome-associated","ECM-affiliated Proteins",2281,45.70931867,1382,18.14194609,1.28697289059636
+"PLXNA2","Matrisome-associated","ECM-affiliated Proteins",45,0.714443342,36,0.374415782,0.318921719938635
+"PLXNA3","Matrisome-associated","ECM-affiliated Proteins",551,14.83885665,663,11.69657568,0.319028747695706
+"PLXNA4","Matrisome-associated","ECM-affiliated Proteins",0,0,4,0.030888195,-0.0438878736704674
+"PLXNB1","Matrisome-associated","ECM-affiliated Proteins",266,6.571328657,754,12.20223161,-0.802163413624618
+"PLXNB2","Matrisome-associated","ECM-affiliated Proteins",4531,129.9399276,4938,92.76753357,0.481744696281963
+"PLXNB3","Matrisome-associated","ECM-affiliated Proteins",62,1.766324325,43,0.802497304,0.617973206938532
+"PLXNC1","Matrisome-associated","ECM-affiliated Proteins",10,0.239392547,0,0,0.309633197902983
+"PLXND1","Matrisome-associated","ECM-affiliated Proteins",725,18.87836858,740,12.62276626,0.545179670624485
+"PMF1","Core matrisome","ECM Glycoproteins",138,20.31697771,253,24.40039771,-0.252848176960271
+"PODN","Core matrisome","Proteoglycans",271,14.40852384,1284,44.72100849,-1.56912857001771
+"PODNL1","Core matrisome","Proteoglycans",45,2.267787839,186,6.140436136,-1.12769787678316
+"POM121","Core matrisome","ECM Glycoproteins",173,5.240916394,180,3.572152572,0.448884337999942
+"POMZP3","Core matrisome","ECM Glycoproteins",44,5.150579997,59,4.524304623,0.154929587029299
+"POSTN","Core matrisome","ECM Glycoproteins",4230,227.3625044,1522,53.59070815,2.06459847230228
+"PPBP","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"PRELP","Core matrisome","Proteoglycans",3,0.093663002,10,0.204523486,-0.139294264825909
+"PRG1","Core matrisome","Proteoglycans",0,0,0,0,0
+"PRG2","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"PRG2","Core matrisome","Proteoglycans",0,0,0,0,0
+"PRG3","Core matrisome","Proteoglycans",0,0,0,0,0
+"PRG4","Core matrisome","Proteoglycans",0,0,0,0,0
+"PRL","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"PROL1","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"PRSS1","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"PRSS12","Matrisome-associated","ECM Regulators",848,33.68913252,120,3.122997153,3.07271839309852
+"PRSS2","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"PRSS3","Matrisome-associated","ECM Regulators",42,6.203536706,109,10.54661106,-0.680692178865346
+"PSPN","Matrisome-associated","Secreted Factors",0,0,6,1.516079191,-1.33117733027167
+"PTN","Matrisome-associated","Secreted Factors",1091,128.289598,760,58.54322625,1.11859690890632
+"PXDN","Core matrisome","ECM Glycoproteins",15198,404.7935352,12158,212.1317297,0.929000492939879
+"PXDNL","Core matrisome","ECM Glycoproteins",1,0.037793843,0,0,0.0535198818259574
+"PXN","Core matrisome","ECM Glycoproteins",1487,64.07749769,1503,42.42774227,0.583541827046294
+"PZP","Matrisome-associated","ECM Regulators",0,0,39,1.006827862,-1.00491687315814
+"REG1A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"REG1B","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"REG3A","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"REG3G","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"REG4","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"RELN","Core matrisome","ECM Glycoproteins",666,10.45679305,107,1.100536442,2.44737354555171
+"RIF1","Matrisome-associated","Secreted Factors",2068,36.90970698,496,5.799200255,2.47913033858768
+"RLF","Matrisome-associated","Secreted Factors",701,20.3766684,189,3.598929427,2.2166670593526
+"RPTN","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"RSPO1","Core matrisome","ECM Glycoproteins",0,0,116,4.469218878,-2.45133479987228
+"RSPO2","Core matrisome","ECM Glycoproteins",20,1.15385839,9,0.340142886,0.684536570954915
+"RSPO3","Core matrisome","ECM Glycoproteins",0,0,13,0.722633729,-0.784615984483292
+"RSPO4","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"S100A1","Matrisome-associated","Secreted Factors",3,0.917550523,0,0,0.939264589890561
+"S100A10","Matrisome-associated","Secreted Factors",1445,248.8344835,1034,116.643253,1.08655403680463
+"S100A11","Matrisome-associated","Secreted Factors",2927,895.2234602,3149,630.9250333,0.504105073655416
+"S100A12","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100A13","Matrisome-associated","Secreted Factors",1202,155.7584552,1657,140.6585184,0.146125902468013
+"S100A14","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100A16","Matrisome-associated","Secreted Factors",1978,336.4729934,1649,183.7557538,0.86915275918391
+"S100A2","Matrisome-associated","Secreted Factors",23,4.343581166,39,4.824819588,-0.124406433202468
+"S100A3","Matrisome-associated","Secreted Factors",31,7.631334837,30,4.83789498,0.564135431712946
+"S100A4","Matrisome-associated","Secreted Factors",499,160.7372815,2115,446.2958119,-1.4675769824516
+"S100A5","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100A6","Matrisome-associated","Secreted Factors",16699,4441.860738,32230,5616.052325,-0.338324321629162
+"S100A7","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100A7A","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100A7L2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100A8","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100A9","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100B","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100G","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100P","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"S100Z","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"SCD","Matrisome-associated","Secreted Factors",14479,481.0666379,2123,46.20755956,3.35214278096806
+"SCUBE1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"SCUBE2","Matrisome-associated","Secreted Factors",5,0.192983858,0,0,0.254574522378571
+"SCUBE3","Matrisome-associated","Secreted Factors",2653,94.22947886,404,9.399987384,3.19482645936355
+"SCYL1","Matrisome-associated","Secreted Factors",1289,88.40282354,2743,123.2353756,-0.474683733796523
+"SDC1","Matrisome-associated","ECM-affiliated Proteins",808,43.5201313,453,15.98355591,1.39031929460108
+"SDC2","Matrisome-associated","ECM-affiliated Proteins",2447,127.5634817,784,26.77347998,2.21070104373119
+"SDC3","Matrisome-associated","ECM-affiliated Proteins",1070,37.95982304,1974,45.87582804,-0.266857050718865
+"SDC4","Matrisome-associated","ECM-affiliated Proteins",2880,200.315471,1832,83.47258065,1.25290301559713
+"SEMA3A","Matrisome-associated","ECM-affiliated Proteins",2556,82.05713183,521,10.95694731,2.79625494607648
+"SEMA3B","Matrisome-associated","ECM-affiliated Proteins",297,18.44069585,323,13.13771221,0.459531179402074
+"SEMA3C","Matrisome-associated","ECM-affiliated Proteins",4617,162.1170258,1421,32.68580589,2.27569465578446
+"SEMA3D","Matrisome-associated","ECM-affiliated Proteins",410,11.90264485,8,0.152140897,3.48527776498227
+"SEMA3E","Matrisome-associated","ECM-affiliated Proteins",6,0.16199287,54,0.955069058,-0.750618351704016
+"SEMA3F","Matrisome-associated","ECM-affiliated Proteins",216,11.16092172,12,0.406185039,3.11239422462921
+"SEMA3G","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"SEMA4A","Matrisome-associated","ECM-affiliated Proteins",0,0,5,0.17233162,-0.229380725780895
+"SEMA4B","Matrisome-associated","ECM-affiliated Proteins",70,3.22609088,259,7.819422648,-1.06136042267319
+"SEMA4C","Matrisome-associated","ECM-affiliated Proteins",224,11.45698221,441,14.77600999,-0.340777762551669
+"SEMA4D","Matrisome-associated","ECM-affiliated Proteins",28,0.748844413,100,1.751983167,-0.654069700830809
+"SEMA4F","Matrisome-associated","ECM-affiliated Proteins",100,4.251696783,73,2.033206601,0.791939854120723
+"SEMA4G","Matrisome-associated","ECM-affiliated Proteins",62,2.559384281,38,1.027599234,0.811855174605516
+"SEMA5A","Matrisome-associated","ECM-affiliated Proteins",2075,31.92544312,87,0.876868465,4.13280340517714
+"SEMA5B","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"SEMA6A","Matrisome-associated","ECM-affiliated Proteins",6,0.15889942,0,0,0.212755361371251
+"SEMA6B","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"SEMA6C","Matrisome-associated","ECM-affiliated Proteins",10,0.451703142,10,0.295903074,0.163788650481399
+"SEMA6D","Matrisome-associated","ECM-affiliated Proteins",366,9.554972165,18,0.307834444,3.01267094430422
+"SEMA7A","Matrisome-associated","ECM-affiliated Proteins",491,25.87827872,72,2.485894862,2.94683978901286
+"SERPINA1","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINA10","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINA11","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINA12","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINA3","Matrisome-associated","ECM Regulators",19,2.170959162,0,0,1.66491929744823
+"SERPINA4","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINA5","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINA6","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINA7","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINA9","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINB1","Matrisome-associated","ECM Regulators",327,45.9812122,710,65.40145025,-0.49913081333148
+"SERPINB10","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINB11","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINB12","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINB13","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINB2","Matrisome-associated","ECM Regulators",15,1.258137144,0,0,1.1751331083254
+"SERPINB3","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINB4","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINB5","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINB6","Matrisome-associated","ECM Regulators",1096,97.22451361,1767,102.6829036,-0.0780230021731503
+"SERPINB7","Matrisome-associated","ECM Regulators",896,70.37648213,6,0.308721703,5.76921854944252
+"SERPINB8","Matrisome-associated","ECM Regulators",388,18.61856877,297,9.336140598,0.924522197090639
+"SERPINB9","Matrisome-associated","ECM Regulators",151,6.618317379,332,9.532462215,-0.467298443347561
+"SERPINC1","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPIND1","Matrisome-associated","ECM Regulators",5,0.408993705,0,0,0.494665166093561
+"SERPINE1","Matrisome-associated","ECM Regulators",8544,487.9695788,4440,166.1157628,1.54889689219977
+"SERPINE2","Matrisome-associated","ECM Regulators",3599,271.3063642,9721,480.0488617,-0.820952739993752
+"SERPINE3","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SERPINF1","Matrisome-associated","ECM Regulators",209,24.76847733,850,65.98850883,-1.37830634745405
+"SERPINF2","Matrisome-associated","ECM Regulators",7,0.542313443,0,0,0.625095992690181
+"SERPING1","Matrisome-associated","ECM Regulators",0,0,296,17.76480892,-4.229957694381
+"SERPINH1","Matrisome-associated","ECM Regulators",13560,1061.859072,11969,613.9901808,0.789315036788827
+"SERPINI1","Matrisome-associated","ECM Regulators",22,2.009477163,25,1.495880047,0.269964269727854
+"SERPINI2","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SFRP1","Matrisome-associated","Secreted Factors",1588,64.58471135,4339,115.6019717,-0.830160736076998
+"SFRP2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"SFRP4","Matrisome-associated","Secreted Factors",4,0.244433237,35,1.40108563,-0.948198022585373
+"SFRP5","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"SFTA2","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"SFTA3","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"SFTPA1","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"SFTPA2","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"SFTPB","Matrisome-associated","ECM-affiliated Proteins",6,0.297259346,0,0,0.375466929693799
+"SFTPC","Matrisome-associated","ECM-affiliated Proteins",0,0,0,0,0
+"SFTPD","Matrisome-associated","ECM-affiliated Proteins",5,0.708008587,0,0,0.772315228114829
+"SHH","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"SLIT1","Core matrisome","ECM Glycoproteins",0,0,10,0.150059534,-0.201708545676998
+"SLIT2","Core matrisome","ECM Glycoproteins",154,5.652111221,192,4.616231428,0.244209904199713
+"SLIT3","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"SLPI","Matrisome-associated","ECM Regulators",0,0,141,28.06140891,-4.86103274204937
+"SMAP2","Core matrisome","ECM Glycoproteins",562,31.34828124,773,28.24576093,0.145461533306433
+"SMOC1","Core matrisome","ECM Glycoproteins",37,1.817732594,67,2.156251624,-0.163677520310376
+"SMOC2","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"SNED1","Core matrisome","ECM Glycoproteins",9,0.239255931,53,0.922980315,-0.633869830825119
+"SPAM1","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SPARC","Core matrisome","ECM Glycoproteins",68375,3460.175033,44657,1480.425781,1.22427555150251
+"SPARCL1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"SPOCK1","Core matrisome","Proteoglycans",1640,61.72508925,1904,46.94411855,0.387688772076872
+"SPOCK2","Core matrisome","Proteoglycans",0,0,1,0.019026733,-0.0271918994533203
+"SPOCK3","Core matrisome","Proteoglycans",34,1.733150988,14,0.467500289,0.897204373699414
+"SPON1","Core matrisome","ECM Glycoproteins",31,1.096345164,309,7.158803758,-1.96048136337437
+"SPON2","Core matrisome","ECM Glycoproteins",283,20.75657085,4930,236.871307,-3.45065816851164
+"SPP1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"SRGN","Core matrisome","Proteoglycans",1863,269.9047301,794,75.35542258,1.82698306123202
+"SRPX","Core matrisome","ECM Glycoproteins",495,47.25650381,137,8.567878961,2.33445235202785
+"SRPX2","Core matrisome","ECM Glycoproteins",202,16.75723777,375,20.3788042,-0.267773979267995
+"SSPO","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"ST14","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"SULF1","Matrisome-associated","ECM Regulators",11913,358.1489851,1618,31.86526002,3.44994713431825
+"SULF2","Matrisome-associated","ECM Regulators",289,11.79601798,479,12.80765035,-0.109772912109609
+"SVEP1","Core matrisome","ECM Glycoproteins",2389,35.16337871,4135,39.87000853,-0.176513070791668
+"TCHH","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"TCHHL1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"TDGF1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"TECTA","Core matrisome","ECM Glycoproteins",15,0.42132422,17,0.312802672,0.114585606703116
+"TECTB","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"TGFA","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"TGFB1","Matrisome-associated","Secreted Factors",605,49.96062597,1214,65.67310493,-0.387721915287406
+"TGFB2","Matrisome-associated","Secreted Factors",758,23.12893058,761,15.21133637,0.573760951885344
+"TGFB3","Matrisome-associated","Secreted Factors",40,2.283066334,167,6.244121947,-1.14176693300895
+"TGFBI","Core matrisome","ECM Glycoproteins",7728,500.5292076,59424,2521.276989,-2.33032109011607
+"TGM1","Matrisome-associated","ECM Regulators",6,0.392527915,0,0,0.477706248519277
+"TGM2","Matrisome-associated","ECM Regulators",26036,1157.916865,80500,2345.283581,-1.01760031545911
+"TGM3","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"TGM4","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"TGM5","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"TGM6","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"TGM7","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"THBS1","Core matrisome","ECM Glycoproteins",68106,2136.987529,38762,796.7446522,1.42225450043392
+"THBS2","Core matrisome","ECM Glycoproteins",6877,215.076433,4051,82.99509194,1.36316479417743
+"THBS3","Core matrisome","ECM Glycoproteins",620,33.96818522,262,9.403257155,1.74900763257161
+"THBS4","Core matrisome","ECM Glycoproteins",0,0,2,0.073920631,-0.102887373682823
+"THPO","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"THSD4","Core matrisome","ECM Glycoproteins",801,15.91270397,210,2.73292132,2.1797303275267
+"TIMP1","Matrisome-associated","ECM Regulators",6249,1239.396394,39566,5140.652138,-2.05143076999152
+"TIMP2","Matrisome-associated","ECM Regulators",8730,433.9323614,7735,251.8630629,0.78243474739194
+"TIMP3","Matrisome-associated","ECM Regulators",1398,46.29632792,1557,33.77725503,0.443584112113824
+"TIMP4","Matrisome-associated","ECM Regulators",31,3.448821255,127,9.255695957,-1.20493035708983
+"TINAG","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"TINAGL1","Core matrisome","ECM Glycoproteins",160,12.74353379,165,8.60895034,0.516302255148164
+"TLL1","Matrisome-associated","ECM Regulators",16,0.373768813,30,0.45909303,-0.0869326324563109
+"TLL2","Matrisome-associated","ECM Regulators",7,0.18781938,0,0,0.248315476383488
+"TMPRSS15","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"TNC","Core matrisome","ECM Glycoproteins",4450,94.00625183,4926,68.16909053,0.457894964991179
+"TNF","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"TNFAIP6","Core matrisome","ECM Glycoproteins",13,1.658549892,198,16.54804696,-2.72259902594469
+"TNFSF10","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"TNFSF11","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"TNFSF12","Matrisome-associated","Secreted Factors",56,6.260800122,55,4.02810579,0.530113534368599
+"TNFSF13","Matrisome-associated","Secreted Factors",0,0,4,0.20916031,-0.27400552921063
+"TNFSF13B","Matrisome-associated","Secreted Factors",8,0.544140782,23,1.024815043,-0.390985839227161
+"TNFSF14","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"TNFSF15","Matrisome-associated","Secreted Factors",362,9.721559687,0,0,3.42244288771898
+"TNFSF18","Matrisome-associated","Secreted Factors",22,5.343382457,0,0,2.66525232816845
+"TNFSF4","Matrisome-associated","Secreted Factors",941,48.9425074,25,0.851790842,4.75327519274976
+"TNFSF8","Matrisome-associated","Secreted Factors",8,0.31561347,0,0,0.395735684495072
+"TNFSF9","Matrisome-associated","Secreted Factors",8,0.87291293,3,0.214436426,0.624996862633679
+"TNN","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"TNR","Core matrisome","ECM Glycoproteins",0,0,10,0.229310629,-0.297849509928209
+"TNXB","Core matrisome","ECM Glycoproteins",12,0.023393137,1325,1.692074456,-1.39535784820872
+"TPO","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"TSKU","Core matrisome","ECM Glycoproteins",500,33.51937335,1136,49.88851585,-0.559933841429018
+"TSPEAR","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"VCAN","Core matrisome","Proteoglycans",15220,222.7040556,2171,20.80988419,3.35853739726558
+"VEGFA","Matrisome-associated","Secreted Factors",744,36.92056887,281,9.134780891,1.903665708381
+"VEGFB","Matrisome-associated","Secreted Factors",338,34.02002836,454,29.93437468,0.178969381075123
+"VEGFC","Matrisome-associated","Secreted Factors",756,66.06363765,446,25.53124029,1.33783861891491
+"VIP","Matrisome-associated","ECM Regulators",0,0,0,0,0
+"VIT","Core matrisome","ECM Glycoproteins",1,0.052720547,0,0,0.0741225123709826
+"VTN","Core matrisome","ECM Glycoproteins",0,0,756,53.65130333,-5.77218399673709
+"VWA1","Core matrisome","ECM Glycoproteins",29,1.130838185,28,0.71524835,0.313003560938836
+"VWA2","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"VWA3A","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"VWA3B","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"VWA5A","Core matrisome","ECM Glycoproteins",469,21.00729208,3375,99.03013578,-2.18438115920173
+"VWA5B1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"VWA5B2","Core matrisome","ECM Glycoproteins",3,0.135578361,0,0,0.183427263178615
+"VWA7","Core matrisome","ECM Glycoproteins",10,0.103909291,14,0.095296902,0.0112996357121754
+"VWC2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"VWC2L","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"VWCE","Core matrisome","ECM Glycoproteins",9,0.462408097,0,0,0.548345963384309
+"VWDE","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"VWF","Core matrisome","ECM Glycoproteins",24,0.493626184,22,0.29641897,0.204287087726196
+"WFIKKN1","Matrisome-associated","Secreted Factors",7,0.652836255,0,0,0.724943805210485
+"WFIKKN2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"WIF1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"WISP1","Core matrisome","ECM Glycoproteins",134,4.691549523,277,6.353128536,-0.369536724717158
+"WISP2","Core matrisome","ECM Glycoproteins",4,0.517592603,0,0,0.6017845519424
+"WISP3","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"WNT1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"WNT10A","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"WNT10B","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"WNT11","Matrisome-associated","Secreted Factors",0,0,11,0.679363976,-0.747914945856703
+"WNT16","Matrisome-associated","Secreted Factors",52,2.926610962,9,0.331818448,1.55988723752033
+"WNT2","Matrisome-associated","Secreted Factors",42,2.625722694,370,15.15296631,-2.15545863108533
+"WNT2B","Matrisome-associated","Secreted Factors",39,2.609696183,82,3.594475784,-0.348022848669733
+"WNT3","Matrisome-associated","Secreted Factors",5,0.607202552,0,0,0.684551759972059
+"WNT3A","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"WNT4","Matrisome-associated","Secreted Factors",13,0.60480795,24,0.731445121,-0.109576003339655
+"WNT5A","Matrisome-associated","Secreted Factors",8070,234.7665778,2684,51.14952588,2.17663317520833
+"WNT5B","Matrisome-associated","Secreted Factors",708,55.65811446,601,30.95038603,0.826449228530124
+"WNT6","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"WNT7A","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"WNT7B","Matrisome-associated","Secreted Factors",1,0.046440441,0,0,0.0654902017807673
+"WNT8A","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"WNT8B","Matrisome-associated","Secreted Factors",4,0.364078163,0,0,0.447926314553901
+"WNT9A","Matrisome-associated","Secreted Factors",4,0.586048399,18,1.727596691,-0.78219354355699
+"WNT9B","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"XCL1","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"XCL2","Matrisome-associated","Secreted Factors",0,0,0,0,0
+"ZFP91","Matrisome-associated","Secreted Factors",1551,49.21885249,671,13.94885542,1.74819403644884
+"ZP1","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"ZP2","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"ZP3","Core matrisome","ECM Glycoproteins",6,0.692534956,34,2.570784855,-1.07705558190729
+"ZP4","Core matrisome","ECM Glycoproteins",0,0,0,0,0
+"ZPLD1","Core matrisome","ECM Glycoproteins",13,0.652604323,0,0,0.724741346785426

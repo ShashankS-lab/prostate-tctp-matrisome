@@ -1,0 +1,39 @@
+# Raw datasets — retained locally, not committed
+data/
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.temp
+*~
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Logs and temporary outputs
+*.log
+*.out
+/tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# External validation raw datasets
+revision_2026_12_26/external_validation/GSE54460/raw/
+
+# Generated backup files
+*.bak
+
+# Old script copies and backups
+*.save
+*.backup

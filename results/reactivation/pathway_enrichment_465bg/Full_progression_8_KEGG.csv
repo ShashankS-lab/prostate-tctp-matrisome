@@ -1,0 +1,6 @@
+"category","subcategory","ID","Description","GeneRatio","BgRatio","pvalue","p.adjust","qvalue","geneID","Count"
+"Environmental Information Processing","Signaling molecules and interaction","hsa04512","ECM-receptor interaction","4/5","41/262",0.00233627272566528,0.0131365483814415,0.00691397283233761,"7059/1277/7058/1280",4
+"Cellular Processes","Cellular community - eukaryotes","hsa04510","Focal adhesion","4/5","43/262",0.00282709258755587,0.0131365483814415,0.00691397283233761,"7059/1277/7058/1280",4
+"Human Diseases","Infectious disease: viral","hsa05165","Human papillomavirus infection","4/5","47/262",0.00402835806889505,0.0131365483814415,0.00691397283233761,"7059/1277/7058/1280",4
+NA,NA,"hsa04518","Integrin signaling","4/5","48/262",0.00437884946048049,0.0131365483814415,0.00691397283233761,"7059/1277/7058/1280",4
+"Environmental Information Processing","Signal transduction","hsa04151","PI3K-Akt signaling pathway","4/5","60/262",0.0105009526277057,0.0252022863064937,0.013264361213944,"7059/1277/7058/1280",4

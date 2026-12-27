@@ -1,0 +1,888 @@
+
+========== scripts/04_build_developmental_consensus.R ==========
+library(data.table)
+library(dplyr)
+
+cat("Reading developmental matrisome datasets...\n")
+
+g25018 <- fread(
+  "results/development/GSE25018/GSE25018_matrisome.csv",
+  data.table = FALSE
+)
+
+g90772 <- fread(
+  "results/development/GSE90772/GSE90772_matrisome.csv",
+  data.table = FALSE
+)
+
+g86904 <- fread(
+  "results/development/GSE86904/GSE86904_matrisome.csv",
+  data.table = FALSE
+)
+
+cat("GSE25018:", nrow(g25018), "rows\n")
+cat("GSE90772:", nrow(g90772), "rows\n")
+cat("GSE86904:", nrow(g86904), "rows\n")
+
+
+# ------------------------------------------------------------
+# Keep gene, matrisome classification and developmental effect
+# ------------------------------------------------------------
+
+d1 <- g25018 %>%
+  transmute(
+    GENE = `Annotated Gene`,
+    Division = `Annotated Matrisome Division`,
+    Category = `Annotated Matrisome Category`,
+    GSE25018_log2FC = log2_EMB_vs_NPF
+  ) %>%
+  distinct(GENE, .keep_all = TRUE)
+
+d2 <- g90772 %>%
+  transmute(
+    GENE = `Annotated Gene`,
+    GSE90772_log2FC = log2_EPF_vs_CAF
+  ) %>%
+  distinct(GENE, .keep_all = TRUE)
+
+d3 <- g86904 %>%
+  transmute(
+    GENE = `Annotated Gene`,
+    GSE86904_log2FC = log2_FC_vs_Adult
+  ) %>%
+  distinct(GENE, .keep_all = TRUE)
+
+
+# ------------------------------------------------------------
+# Combine datasets
+# ------------------------------------------------------------
+
+consensus <- full_join(d1, d2, by = "GENE") %>%
+  full_join(d3, by = "GENE")
+
+
+# Recover matrisome classification if gene was absent from GSE25018
+
+classification <- bind_rows(
+  g25018 %>%
+    transmute(
+      GENE = `Annotated Gene`,
+      Division = `Annotated Matrisome Division`,
+      Category = `Annotated Matrisome Category`
+    ),
+  g90772 %>%
+    transmute(
+      GENE = `Annotated Gene`,
+      Division = `Annotated Matrisome Division`,
+      Category = `Annotated Matrisome Category`
+    ),
+  g86904 %>%
+    transmute(
+      GENE = `Annotated Gene`,
+      Division = `Annotated Matrisome Division`,
+      Category = `Annotated Matrisome Category`
+    )
+) %>%
+  filter(!is.na(GENE), GENE != "") %>%
+  distinct(GENE, .keep_all = TRUE)
+
+consensus <- consensus %>%
+  dplyr::select(
+    -Division,
+    -Category
+  ) %>%
+  left_join(
+    classification,
+    by = "GENE"
+  )
+
+
+# ------------------------------------------------------------
+# Determine presence and fetal-enriched direction
+# ------------------------------------------------------------
+
+consensus <- consensus %>%
+  mutate(
+
+    Present_GSE25018 = !is.na(GSE25018_log2FC),
+    Present_GSE90772 = !is.na(GSE90772_log2FC),
+    Present_GSE86904 = !is.na(GSE86904_log2FC),
+
+    Datasets_present =
+      Present_GSE25018 +
+      Present_GSE90772 +
+      Present_GSE86904,
+
+    Fetal_enriched_GSE25018 =
+      !is.na(GSE25018_log2FC) &
+      GSE25018_log2FC > 0,
+
+    Fetal_enriched_GSE90772 =
+      !is.na(GSE90772_log2FC) &
+      GSE90772_log2FC > 0,
+
+    Fetal_enriched_GSE86904 =
+      !is.na(GSE86904_log2FC) &
+      GSE86904_log2FC > 0,
+
+    Fetal_support =
+      Fetal_enriched_GSE25018 +
+      Fetal_enriched_GSE90772 +
+      Fetal_enriched_GSE86904
+  )
+
+
+# ------------------------------------------------------------
+# Stronger developmental enrichment
+#
+# log2FC >= 1 = at least ~2-fold developmental enrichment
+# within the corresponding dataset.
+# ------------------------------------------------------------
+
+consensus <- consensus %>%
+  mutate(
+
+    Strong_GSE25018 =
+      !is.na(GSE25018_log2FC) &
+      GSE25018_log2FC >= 1,
+
+    Strong_GSE90772 =
+      !is.na(GSE90772_log2FC) &
+      GSE90772_log2FC >= 1,
+
+    Strong_GSE86904 =
+      !is.na(GSE86904_log2FC) &
+      GSE86904_log2FC >= 1,
+
+    Strong_fetal_support =
+      Strong_GSE25018 +
+      Strong_GSE90772 +
+      Strong_GSE86904
+  )
+
+
+# ------------------------------------------------------------
+# Consensus classes
+# ------------------------------------------------------------
+
+consensus <- consensus %>%
+  mutate(
+    Consensus_class = case_when(
+
+      Strong_fetal_support >= 2 ~
+        "High-confidence developmental",
+
+      Fetal_support >= 2 ~
+        "Supported developmental",
+
+      Strong_fetal_support == 1 ~
+        "Dataset-specific strong",
+
+      Fetal_support == 1 ~
+        "Dataset-specific weak",
+
+      TRUE ~
+        "Not fetal-enriched"
+    )
+  )
+
+
+# ------------------------------------------------------------
+# Sort
+# ------------------------------------------------------------
+
+consensus <- consensus %>%
+  arrange(
+    desc(Strong_fetal_support),
+    desc(Fetal_support),
+    desc(Datasets_present)
+  )
+
+
+# ------------------------------------------------------------
+# Main developmental signature
+#
+# Require fetal enrichment in at least 2 independent datasets.
+# ------------------------------------------------------------
+
+developmental_signature <- consensus %>%
+  filter(
+    Fetal_support >= 2
+  )
+
+high_confidence <- consensus %>%
+  filter(
+    Strong_fetal_support >= 2
+  )
+
+
+# ------------------------------------------------------------
+# Save
+# ------------------------------------------------------------
+
+outdir <- "results/development/consensus"
+
+dir.create(
+  outdir,
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
+write.csv(
+  consensus,
+  file.path(
+    outdir,
+    "developmental_matrisome_all_genes.csv"
+  ),
+  row.names = FALSE
+)
+
+write.csv(
+  developmental_signature,
+  file.path(
+    outdir,
+    "developmental_matrisome_signature.csv"
+  ),
+  row.names = FALSE
+)
+
+write.csv(
+  high_confidence,
+  file.path(
+    outdir,
+    "developmental_matrisome_high_confidence.csv"
+  ),
+  row.names = FALSE
+)
+
+
+# ------------------------------------------------------------
+# Summary
+# ------------------------------------------------------------
+
+cat("\n========== DEVELOPMENTAL CONSENSUS ==========\n")
+
+cat(
+  "\nTotal unique matrisome genes:",
+  nrow(consensus),
+  "\n"
+)
+
+cat(
+  "Fetal-enriched in >=2 datasets:",
+  nrow(developmental_signature),
+  "\n"
+)
+
+cat(
+  "Strongly fetal-enriched in >=2 datasets:",
+  nrow(high_confidence),
+  "\n"
+)
+
+cat("\nConsensus classes:\n")
+print(table(consensus$Consensus_class))
+
+cat("\nMatrisome categories in developmental signature:\n")
+print(table(developmental_signature$Category))
+
+cat("\nHigh-confidence developmental genes:\n")
+
+print(
+  high_confidence %>%
+    dplyr::select(
+      GENE,
+      Division,
+      Category,
+      GSE25018_log2FC,
+      GSE90772_log2FC,
+      GSE86904_log2FC,
+      Fetal_support,
+      Strong_fetal_support
+    ) %>%
+    head(40)
+)
+
+cat("\nConsensus analysis complete.\n")
+
+========== scripts/06_build_fetal_adult_candidate_set.R ==========
+library(data.table)
+library(dplyr)
+
+cat("Reading datasets...\n")
+
+# Fetal-high / adult-suppressed genes from GSE86904
+fa <- fread(
+  "results/development/fetal_vs_adult/GSE86904_fetal_high_adult_suppressed.csv",
+  data.table = FALSE
+)
+
+# Developmental consensus: fetal-enriched in >=2 datasets
+consensus <- fread(
+  "results/development/consensus/developmental_matrisome_signature.csv",
+  data.table = FALSE
+)
+
+# High-confidence developmental consensus:
+# strongly fetal-enriched in >=2 datasets
+highconf <- fread(
+  "results/development/consensus/developmental_matrisome_high_confidence.csv",
+  data.table = FALSE
+)
+
+cat("Fetal-high/adult-suppressed:", nrow(fa), "\n")
+cat("Developmental consensus:", nrow(consensus), "\n")
+cat("High-confidence developmental:", nrow(highconf), "\n")
+
+
+# ------------------------------------------------------------
+# Gene names
+# ------------------------------------------------------------
+
+fa2 <- fa %>%
+  rename(GENE = `Annotated Gene`) %>%
+  distinct(GENE, .keep_all = TRUE)
+
+
+# ------------------------------------------------------------
+# Candidate set 1:
+# fetal-high/adult-suppressed AND developmental consensus
+# ------------------------------------------------------------
+
+candidate_consensus <- fa2 %>%
+  inner_join(
+    consensus %>%
+      dplyr::select(
+        GENE,
+        Fetal_support,
+        Strong_fetal_support,
+        Consensus_class
+      ),
+    by = "GENE"
+  ) %>%
+  arrange(
+    desc(Strong_fetal_support),
+    desc(Fetal_support),
+    desc(log2_FC_vs_Adult)
+  )
+
+
+# ------------------------------------------------------------
+# Candidate set 2:
+# fetal-high/adult-suppressed AND high-confidence developmental
+# ------------------------------------------------------------
+
+candidate_highconf <- fa2 %>%
+  inner_join(
+    highconf %>%
+      dplyr::select(
+        GENE,
+        Fetal_support,
+        Strong_fetal_support,
+        Consensus_class
+      ),
+    by = "GENE"
+  ) %>%
+  arrange(
+    desc(Strong_fetal_support),
+    desc(log2_FC_vs_Adult)
+  )
+
+
+# ------------------------------------------------------------
+# Save
+# ------------------------------------------------------------
+
+outdir <- "results/development/final_candidates"
+
+dir.create(
+  outdir,
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
+write.csv(
+  candidate_consensus,
+  file.path(
+    outdir,
+    "fetal_high_adult_suppressed_consensus.csv"
+  ),
+  row.names = FALSE
+)
+
+write.csv(
+  candidate_highconf,
+  file.path(
+    outdir,
+    "fetal_high_adult_suppressed_high_confidence.csv"
+  ),
+  row.names = FALSE
+)
+
+
+# ------------------------------------------------------------
+# Summary
+# ------------------------------------------------------------
+
+cat("\n========== FINAL DEVELOPMENTAL CANDIDATES ==========\n")
+
+cat(
+  "\nFetal-high/adult-suppressed + developmental consensus:",
+  nrow(candidate_consensus),
+  "\n"
+)
+
+cat(
+  "Fetal-high/adult-suppressed + HIGH-CONFIDENCE developmental:",
+  nrow(candidate_highconf),
+  "\n"
+)
+
+cat("\nHigh-confidence candidate genes:\n")
+
+print(
+  candidate_highconf %>%
+    dplyr::select(
+      GENE,
+      `Annotated Matrisome Division`,
+      `Annotated Matrisome Category`,
+      FC_expr,
+      Adult_mean,
+      log2_FC_vs_Adult,
+      Fetal_support,
+      Strong_fetal_support
+    )
+)
+
+cat("\nAnalysis complete.\n")
+
+========== scripts/08_TCGA_PRAD_differential_expression.R ==========
+library(DESeq2)
+library(data.table)
+
+cat("Reading TCGA-PRAD data...\n")
+
+counts_file <- "data/cancer/TCGA_PRAD/TCGA_PRAD_raw_counts.csv"
+metadata_file <- "data/cancer/TCGA_PRAD/TCGA_PRAD_sample_metadata.csv"
+
+candidate_file <- paste0(
+  "results/development/final_candidates/",
+  "fetal_high_adult_suppressed_high_confidence.csv"
+)
+
+counts <- fread(counts_file)
+metadata <- fread(metadata_file)
+candidates <- fread(candidate_file)
+
+cat("Genes in matrix:", nrow(counts), "\n")
+cat("Samples in metadata:", nrow(metadata), "\n")
+
+# ------------------------------------------------------------
+# Prepare raw count matrix
+# ------------------------------------------------------------
+
+gene_info <- counts[, .(gene_id, gene_name, gene_type)]
+
+sample_columns <- metadata$sample_id
+
+stopifnot(all(sample_columns %in% colnames(counts)))
+
+count_matrix <- as.matrix(
+  counts[, ..sample_columns]
+)
+
+rownames(count_matrix) <- counts$gene_id
+
+storage.mode(count_matrix) <- "integer"
+
+# ------------------------------------------------------------
+# Prepare metadata
+# Reference = Solid Tissue Normal
+# ------------------------------------------------------------
+
+coldata <- data.frame(
+  sample_id = metadata$sample_id,
+  condition = ifelse(
+    metadata$sample_type == "Primary Tumor",
+    "Tumor",
+    "Normal"
+  )
+)
+
+rownames(coldata) <- coldata$sample_id
+
+coldata$condition <- factor(
+  coldata$condition,
+  levels = c("Normal", "Tumor")
+)
+
+cat("\nSample groups:\n")
+print(table(coldata$condition))
+
+# Ensure exact same sample order
+stopifnot(
+  identical(
+    colnames(count_matrix),
+    rownames(coldata)
+  )
+)
+
+# ------------------------------------------------------------
+# Remove extremely low-expression genes
+# ------------------------------------------------------------
+
+keep <- rowSums(count_matrix >= 10) >= 5
+
+cat("\nGenes before filtering:", nrow(count_matrix), "\n")
+cat("Genes after filtering:", sum(keep), "\n")
+
+count_matrix_filtered <- count_matrix[keep, ]
+
+# ------------------------------------------------------------
+# DESeq2
+# ------------------------------------------------------------
+
+cat("\nRunning DESeq2...\n")
+
+dds <- DESeqDataSetFromMatrix(
+  countData = count_matrix_filtered,
+  colData = coldata,
+  design = ~ condition
+)
+
+dds <- DESeq(dds)
+
+res <- results(
+  dds,
+  contrast = c("condition", "Tumor", "Normal"),
+  alpha = 0.05
+)
+
+res_df <- as.data.frame(res)
+res_df$gene_id <- rownames(res_df)
+
+res_df <- merge(
+  gene_info,
+  res_df,
+  by = "gene_id",
+  all.y = TRUE
+)
+
+res_df <- res_df[
+  order(res_df$padj, -res_df$log2FoldChange),
+]
+
+dir.create(
+  "results/cancer/TCGA_PRAD",
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
+write.csv(
+  res_df,
+  "results/cancer/TCGA_PRAD/TCGA_PRAD_all_DESeq2.csv",
+  row.names = FALSE
+)
+
+# ------------------------------------------------------------
+# Extract 52 developmental candidates
+# ------------------------------------------------------------
+
+candidate_genes <- unique(candidates$GENE)
+
+candidate_res <- res_df[
+  res_df$gene_name %in% candidate_genes,
+]
+
+# Add developmental information
+candidate_res <- merge(
+  candidates,
+  candidate_res,
+  by.x = "GENE",
+  by.y = "gene_name",
+  all.x = TRUE
+)
+
+# Cancer-reactivation classification
+candidate_res$Cancer_status <- ifelse(
+  !is.na(candidate_res$padj) &
+  candidate_res$padj < 0.05 &
+  candidate_res$log2FoldChange > 0,
+  "Reactivated",
+  ifelse(
+    !is.na(candidate_res$padj) &
+    candidate_res$padj < 0.05 &
+    candidate_res$log2FoldChange < 0,
+    "Further_reduced",
+    "Not_significant"
+  )
+)
+
+candidate_res <- candidate_res[
+  order(
+    candidate_res$Cancer_status != "Reactivated",
+    -candidate_res$log2FoldChange
+  ),
+]
+
+write.csv(
+  candidate_res,
+  paste0(
+    "results/cancer/TCGA_PRAD/",
+    "developmental_candidates_TCGA_DESeq2.csv"
+  ),
+  row.names = FALSE
+)
+
+reactivated <- candidate_res[
+  candidate_res$Cancer_status == "Reactivated",
+]
+
+write.csv(
+  reactivated,
+  paste0(
+    "results/cancer/TCGA_PRAD/",
+    "reactivated_developmental_matrisome.csv"
+  ),
+  row.names = FALSE
+)
+
+# ------------------------------------------------------------
+# Summary
+# ------------------------------------------------------------
+
+cat("\n========== TCGA-PRAD RESULTS ==========\n")
+
+cat("Developmental candidates:", nrow(candidate_res), "\n")
+
+cat(
+  "Significantly reactivated in cancer:",
+  sum(candidate_res$Cancer_status == "Reactivated"),
+  "\n"
+)
+
+cat(
+  "Significantly further reduced:",
+  sum(candidate_res$Cancer_status == "Further_reduced"),
+  "\n"
+)
+
+cat(
+  "Not significant:",
+  sum(candidate_res$Cancer_status == "Not_significant"),
+  "\n"
+)
+
+cat("\nTop reactivated developmental genes:\n")
+
+print(
+  reactivated[
+    ,
+    c(
+      "GENE",
+      "log2FoldChange",
+      "padj",
+      "Fetal_support",
+      "Strong_fetal_support"
+    )
+  ][1:min(20, nrow(reactivated)), ]
+)
+
+cat("\nAnalysis complete.\n")
+
+========== scripts/10_TPT1_reactivated_correlation.R ==========
+library(data.table)
+
+cat("Reading TCGA-PRAD TPM data...\n")
+
+tpm_file <- "data/cancer/TCGA_PRAD/TCGA_PRAD_TPM.csv"
+metadata_file <- "data/cancer/TCGA_PRAD/TCGA_PRAD_sample_metadata.csv"
+reactivated_file <- paste0(
+  "results/cancer/TCGA_PRAD/",
+  "reactivated_developmental_matrisome.csv"
+)
+
+tpm <- fread(tpm_file)
+metadata <- fread(metadata_file)
+reactivated <- fread(reactivated_file)
+
+# ------------------------------------------------------------
+# Keep primary tumors only
+# ------------------------------------------------------------
+
+tumor_meta <- metadata[
+  sample_type == "Primary Tumor"
+]
+
+tumor_samples <- tumor_meta$sample_id
+
+stopifnot(all(tumor_samples %in% colnames(tpm)))
+
+cat("Primary tumors:", length(tumor_samples), "\n")
+
+# ------------------------------------------------------------
+# TPT1 expression
+# ------------------------------------------------------------
+
+tpt1_row <- tpm[gene_name == "TPT1"]
+
+if (nrow(tpt1_row) != 1) {
+  stop("Expected exactly one TPT1 row.")
+}
+
+tpt1_expr <- as.numeric(
+  tpt1_row[, ..tumor_samples]
+)
+
+# log2(TPM + 1)
+tpt1_log <- log2(tpt1_expr + 1)
+
+# ------------------------------------------------------------
+# Reactivated genes
+# ------------------------------------------------------------
+
+genes <- unique(reactivated$GENE)
+
+cat("Reactivated genes:", length(genes), "\n")
+
+results <- list()
+
+for (gene in genes) {
+
+  gene_row <- tpm[gene_name == gene]
+
+  if (nrow(gene_row) != 1) {
+    cat("Skipping", gene, "- rows found:", nrow(gene_row), "\n")
+    next
+  }
+
+  gene_expr <- as.numeric(
+    gene_row[, ..tumor_samples]
+  )
+
+  gene_log <- log2(gene_expr + 1)
+
+  test <- cor.test(
+    tpt1_log,
+    gene_log,
+    method = "spearman",
+    exact = FALSE
+  )
+
+  results[[gene]] <- data.frame(
+    GENE = gene,
+    Spearman_rho = unname(test$estimate),
+    pvalue = test$p.value
+  )
+}
+
+cor_results <- rbindlist(results)
+
+# BH multiple-testing correction
+cor_results[, FDR := p.adjust(pvalue, method = "BH")]
+
+# Direction
+cor_results[, Direction := fifelse(
+  Spearman_rho > 0,
+  "Positive",
+  fifelse(
+    Spearman_rho < 0,
+    "Negative",
+    "None"
+  )
+)]
+
+# Statistical significance
+cor_results[, Significant := FDR < 0.05]
+
+setorder(cor_results, -Spearman_rho)
+
+# ------------------------------------------------------------
+# Add cancer-reactivation information
+# ------------------------------------------------------------
+
+reactivation_info <- reactivated[
+  ,
+  .(
+    GENE,
+    log2FoldChange,
+    padj,
+    Fetal_support,
+    Strong_fetal_support
+  )
+]
+
+cor_results <- merge(
+  cor_results,
+  reactivation_info,
+  by = "GENE",
+  all.x = TRUE
+)
+
+setorder(cor_results, -Spearman_rho)
+
+# ------------------------------------------------------------
+# Save
+# ------------------------------------------------------------
+
+dir.create(
+  "results/tpt1",
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
+fwrite(
+  cor_results,
+  "results/tpt1/TPT1_reactivated_genes_spearman.csv"
+)
+
+significant <- cor_results[FDR < 0.05]
+
+fwrite(
+  significant,
+  "results/tpt1/TPT1_significant_reactivated_genes.csv"
+)
+
+# ------------------------------------------------------------
+# Summary
+# ------------------------------------------------------------
+
+cat("\n========== TPT1 CORRELATION RESULTS ==========\n")
+
+cat("Tumor samples:", length(tumor_samples), "\n")
+cat("Reactivated genes tested:", nrow(cor_results), "\n")
+cat(
+  "Significant TPT1-associated genes (FDR < 0.05):",
+  nrow(significant),
+  "\n"
+)
+
+cat(
+  "Significant positive:",
+  nrow(significant[Spearman_rho > 0]),
+  "\n"
+)
+
+cat(
+  "Significant negative:",
+  nrow(significant[Spearman_rho < 0]),
+  "\n"
+)
+
+cat("\nResults:\n")
+
+print(
+  cor_results[
+    ,
+    .(
+      GENE,
+      Spearman_rho,
+      pvalue,
+      FDR,
+      Direction,
+      log2FoldChange
+    )
+  ]
+)
+
+cat("\nAnalysis complete.\n")

@@ -1,0 +1,304 @@
+GENE,Division,Category,GSE25018_log2FC,GSE86904_log2FC,Present_GSE25018,Present_GSE86904,Datasets_present,Fetal_enriched_GSE25018,Fetal_enriched_GSE86904,Fetal_support,Strong_GSE25018,Strong_GSE86904,Strong_fetal_support,Consensus_class
+ADAMTS16,Matrisome-associated,ECM Regulators,5.46895031424821,1.11477821428571,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+ADAMTS5,Matrisome-associated,ECM Regulators,1.47498039437918,1.27168657738095,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+ADAMTSL3,Matrisome-associated,ECM Regulators,5.04430195458935,1.30594309523809,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+BMP7,Matrisome-associated,Secreted Factors,5.51718272348206,1.50418160714286,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+C1QTNF4,Matrisome-associated,ECM-affiliated Proteins,4.55990456965838,1.43870535714286,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+CCL15,Matrisome-associated,Secreted Factors,1.7042853510016,3.17366071428571,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+CHRDL1,Matrisome-associated,Secreted Factors,5.88197414925894,1.28874095238095,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+COL1A1,Core matrisome,Collagens,2.13451547870077,1.12345404761905,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+COL22A1,Core matrisome,Collagens,3.97098114475991,1.37456146825397,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+COL2A1,Core matrisome,Collagens,4.489119638354,5.57957577380952,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+COL3A1,Core matrisome,Collagens,1.09032564628531,4.131390625,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+COL4A5,Core matrisome,Collagens,3.25607244561786,1.36405327380953,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+COL4A6,Core matrisome,Collagens,6.15775845533461,1.28989638888889,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+COL5A1,Core matrisome,Collagens,2.11132755380245,2.35664511904762,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+COL9A3,Core matrisome,Collagens,5.28185465532608,5.67731904761905,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+CPAMD8,Matrisome-associated,ECM Regulators,3.9535141438849,1.40787785714286,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+CRISPLD1,Core matrisome,ECM Glycoproteins,5.28305391836322,2.5656594047619,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+CTSH,Matrisome-associated,ECM Regulators,1.75660589723966,1.72347738095238,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+CXCL12,Matrisome-associated,Secreted Factors,2.7536186430753,1.92379714285714,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+CXCL14,Matrisome-associated,Secreted Factors,2.0062298514945,2.91940642857143,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+DTL,Matrisome-associated,Secreted Factors,1.39750443369294,3.58651851190476,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+EGFL6,Matrisome-associated,Secreted Factors,2.00177320778857,2.18948666666667,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+EMCN,Matrisome-associated,ECM-affiliated Proteins,3.61980897698555,1.06517511904762,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+EMID1,Core matrisome,ECM Glycoproteins,4.55627862164083,1.20653267857143,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+FBLN2,Core matrisome,ECM Glycoproteins,3.26371853918659,3.64409654761905,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+FBN3,Core matrisome,ECM Glycoproteins,4.489119638354,2.23880083333333,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+FREM1,Matrisome-associated,ECM-affiliated Proteins,6.24626958098308,1.13165232142857,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+FREM2,Matrisome-associated,ECM-affiliated Proteins,5.12433313310039,2.87561214285714,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+GDF10,Matrisome-associated,Secreted Factors,7.09297361725436,1.00073166666667,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+GPC3,Matrisome-associated,ECM-affiliated Proteins,7.27230207882476,3.34932964285714,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+HSPG2,Core matrisome,Proteoglycans,1.45023371792043,1.31333523809524,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+IGF2,Matrisome-associated,Secreted Factors,2.38393044239542,4.96148071428571,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+IGFBP2,Core matrisome,ECM Glycoproteins,1.06792115456757,4.06917678571429,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+MDK,Matrisome-associated,Secreted Factors,5.09137772161584,2.05057690476191,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+MEGF6,Matrisome-associated,Secreted Factors,4.64809701094617,1.49843446428572,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+MFAP2,Core matrisome,ECM Glycoproteins,4.94881637077006,3.39832952380952,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+MMRN2,Core matrisome,ECM Glycoproteins,5.72654566318867,2.56015468253968,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+MST1,Matrisome-associated,Secreted Factors,4.10326001147944,1.01844865079365,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+OGN,Core matrisome,Proteoglycans,7.84709837755978,1.48735392857143,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+PGF,Matrisome-associated,Secreted Factors,4.83859649298239,1.09401380952381,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+PLXDC2,Matrisome-associated,ECM-affiliated Proteins,2.33173801280312,2.76076805555555,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+S100A4,Matrisome-associated,Secreted Factors,1.69467323559162,2.95895238095238,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+S100P,Matrisome-associated,Secreted Factors,7.97779130257865,1.37158690476191,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+SEMA5A,Matrisome-associated,ECM-affiliated Proteins,1.09010166408982,2.58556337301587,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+SEMA6A,Matrisome-associated,ECM-affiliated Proteins,5.40629980405541,1.4272694047619,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+SERPINI1,Matrisome-associated,ECM Regulators,1.52718493336165,1.80899488095238,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+SFTPD,Matrisome-associated,ECM-affiliated Proteins,1.52718493336165,1.07180738095238,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+SHH,Matrisome-associated,Secreted Factors,4.60523585353351,2.37130684523809,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+SLIT3,Core matrisome,ECM Glycoproteins,3.31469659308239,1.9939196031746,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+SPON1,Core matrisome,ECM Glycoproteins,4.19452903500736,2.96725633333333,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+WIF1,Matrisome-associated,Secreted Factors,4.60523585353351,1.38481095238095,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+WNT10A,Matrisome-associated,Secreted Factors,3.48078680911422,1.61300416666667,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,TRUE,2,High-confidence two-dataset support
+A2M,Matrisome-associated,ECM Regulators,1.07576860681611,0.918898571428572,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ABI3BP,Core matrisome,ECM Glycoproteins,1.83540973952953,0.114184206349206,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ACAN,Core matrisome,Proteoglycans,1.32526156858699,0.0424758035714277,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ADAMTS13,Matrisome-associated,ECM Regulators,1.86200319244629,0.631170357142856,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ADAMTS15,Matrisome-associated,ECM Regulators,0.46094778885055,1.41914422619048,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+ADAMTS18,Matrisome-associated,ECM Regulators,1.7042853510016,0.58674875,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ADAMTS7,Matrisome-associated,ECM Regulators,2.29984389199728,0.233095873015873,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ADAMTSL4,Matrisome-associated,ECM Regulators,2.13857236367478,0.652901488095237,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+AEBP1,Core matrisome,ECM Glycoproteins,2.26341313287893,0.828092738095238,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+AMH,Matrisome-associated,Secreted Factors,1.86200319244629,0.679554523809523,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ANGPTL1,Matrisome-associated,Secreted Factors,1.14282873717465,0.247421984126984,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ANGPTL6,Matrisome-associated,Secreted Factors,1.86200319244629,0.36748,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+AR,Matrisome-associated,Secreted Factors,3.07823051230025,0.244811666666667,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ASPN,Core matrisome,Proteoglycans,6.74510419295877,0.879009940476191,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ATF2,Matrisome-associated,Secreted Factors,1.04679418487989,0.198545119047619,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+BGLAP,Core matrisome,ECM Glycoproteins,3.21440574848703,0.787928690476192,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+BGN,Core matrisome,Proteoglycans,1.78005773249427,0.674809920634921,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+BMP1,Matrisome-associated,ECM Regulators,1.17534362791585,0.372709325396825,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+BMP2,Matrisome-associated,Secreted Factors,1.752543282183,0.800287500000001,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+BMP3,Matrisome-associated,Secreted Factors,3.41815299468399,0.425581547619047,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+BMP5,Matrisome-associated,Secreted Factors,4.38899035621117,0.485230714285714,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+BMP8A,Matrisome-associated,Secreted Factors,2.73263537535926,0.141966468253968,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+BMP8B,Matrisome-associated,Secreted Factors,2.46397535747127,0.0250399702380957,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+C1QB,Matrisome-associated,ECM-affiliated Proteins,4.33619304819741,0.0592257142857138,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+C1QC,Matrisome-associated,ECM-affiliated Proteins,3.9359254754632,0.192139523809524,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+C1QL1,Matrisome-associated,ECM-affiliated Proteins,5.09908623855931,0.23896130952381,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+C1QTNF2,Matrisome-associated,ECM-affiliated Proteins,1.5552219773358,0.419085,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+C1QTNF3,Matrisome-associated,ECM-affiliated Proteins,3.74660417583245,0.414993511904761,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+C1QTNF6,Matrisome-associated,ECM-affiliated Proteins,1.96869350422777,0.673756190476191,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+C7,Matrisome-associated,Secreted Factors,5.27737640784338,0.4926775,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CABP1,Matrisome-associated,Secreted Factors,2.95903270283505,0.106244801587303,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CBLN2,Matrisome-associated,Secreted Factors,3.57494045304026,0.082928452380953,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CBLN4,Matrisome-associated,Secreted Factors,5.38045742882333,0.360508333333333,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CD209,Matrisome-associated,ECM-affiliated Proteins,1.32526156858699,0.0434413888888887,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CHRD,Matrisome-associated,Secreted Factors,1.91833188767607,0.130180833333333,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CLEC11A,Matrisome-associated,ECM-affiliated Proteins,1.25953514457171,0.170230515873016,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CLEC3B,Matrisome-associated,ECM-affiliated Proteins,3.07823051230025,0.636531547619049,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CLK1,Matrisome-associated,ECM-affiliated Proteins,2.13035605794783,0.75478,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COCH,Core matrisome,ECM Glycoproteins,1.32337403449722,0.092942896825396,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL11A1,Core matrisome,Collagens,5.55232745227778,0.382973452380952,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL11A2,Core matrisome,Collagens,3.09153958792044,0.0641804761904758,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL13A1,Core matrisome,Collagens,3.70302214639707,0.0475806349206342,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL17A1,Core matrisome,Collagens,2.95903270283505,0.387028095238096,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL18A1,Core matrisome,Collagens,0.64215757943321,2.10174,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+COL19A1,Core matrisome,Collagens,1.09040454111068,0.65839,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL20A1,Core matrisome,Collagens,3.74660417583245,0.103299285714286,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL21A1,Core matrisome,Collagens,4.59742020524193,0.909010476190477,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL23A1,Core matrisome,Collagens,6.94214422498783,0.185050595238095,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL24A1,Core matrisome,Collagens,3.09236234728404,0.186140952380953,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL25A1,Core matrisome,Collagens,6.23909756044207,0.441664206349207,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL27A1,Core matrisome,Collagens,3.27660275018438,0.982640047619047,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL4A4,Core matrisome,Collagens,1.39014027393478,0.13479619047619,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL5A2,Core matrisome,Collagens,0.509009230598885,3.16084934523809,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+COL5A3,Core matrisome,Collagens,1.38472291188531,0.203048154761905,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL9A1,Core matrisome,Collagens,5.45663597638653,0.351645119047618,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COL9A2,Core matrisome,Collagens,6.55431424405774,0.91723863095238,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+COLQ,Core matrisome,ECM Glycoproteins,2.55919693788697,0.502103571428571,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CRHBP,Matrisome-associated,Secreted Factors,3.43130075276884,0.635034285714286,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CSH1,Matrisome-associated,Secreted Factors,2.25231206485924,0.306554642857144,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CSPG5,Matrisome-associated,ECM-affiliated Proteins,2.73263537535926,0.742955297619047,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CST7,Matrisome-associated,ECM Regulators,1.32526156858699,0.0257416666666668,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CTSW,Matrisome-associated,ECM Regulators,1.7042853510016,0.158365952380953,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+CX3CL1,Matrisome-associated,Secreted Factors,4.58274824998166,0.656840476190476,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+EDA,Matrisome-associated,Secreted Factors,3.13257880973573,0.539595892857142,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+EGFL7,Matrisome-associated,Secreted Factors,1.64694556766428,0.454397380952381,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+EGFL8,Matrisome-associated,Secreted Factors,0.61845398083373,1.85321279761905,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+ELN,Core matrisome,ECM Glycoproteins,3.65265461445487,0.330160416666667,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+EMILIN2,Core matrisome,ECM Glycoproteins,1.54520567351524,0.227143611111111,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+EMILIN3,Core matrisome,ECM Glycoproteins,4.91918671191416,0.31223880952381,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+EPYC,Core matrisome,Proteoglycans,1.09040454111068,0.779398571428571,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+F10,Matrisome-associated,ECM Regulators,1.84915569533517,0.355658333333334,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+F13A1,Matrisome-associated,ECM Regulators,3.97098114475991,0.157529047619048,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+FGF12,Matrisome-associated,Secreted Factors,3.48078680911422,0.125645198412699,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+FGF14,Matrisome-associated,Secreted Factors,2.36202197585667,0.13023519047619,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+FGF18,Matrisome-associated,Secreted Factors,1.09040454111068,0.191636706349206,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+FGF9,Matrisome-associated,Secreted Factors,3.09074856163905,0.386001904761905,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+FGL2,Core matrisome,ECM Glycoproteins,3.66332405485239,0.501575,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+FNDC1,Core matrisome,ECM Glycoproteins,3.94587920356166,0.569260119047619,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+FRAS1,Core matrisome,ECM Glycoproteins,5.50527495027661,0.975626761904763,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+FRZB,Matrisome-associated,Secreted Factors,3.74660417583245,0.015597708333333,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+GPC2,Matrisome-associated,ECM-affiliated Proteins,3.74660417583245,0.471180952380953,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+GPC5,Matrisome-associated,ECM-affiliated Proteins,1.32526156858699,0.228684285714285,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+GPC6,Matrisome-associated,ECM-affiliated Proteins,0.961027072398451,1.20244845238095,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+HAPLN1,Core matrisome,Proteoglycans,5.27219413344569,0.284121011904761,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+HAPLN4,Core matrisome,Proteoglycans,3.02723721908114,0.237830833333334,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+HGFAC,Matrisome-associated,Secreted Factors,2.73263537535926,0.335470238095239,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+HHIP,Matrisome-associated,Secreted Factors,4.58274824998166,0.259517857142857,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+HTRA3,Matrisome-associated,ECM Regulators,4.40083796581976,0.188815952380953,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+HYAL2,Matrisome-associated,ECM Regulators,2.73263537535926,0.100455595238095,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+IGF1,Matrisome-associated,Secreted Factors,6.3425045623966,0.114811095238095,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+IGFBPL1,Core matrisome,ECM Glycoproteins,4.64918605685119,0.855943571428573,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+IGSF10,Core matrisome,ECM Glycoproteins,1.62924796394853,0.332353095238095,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+IL1A,Matrisome-associated,Secreted Factors,0.46094778885055,2.63408535714286,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+IL1B,Matrisome-associated,Secreted Factors,0.46094778885055,4.64496880952381,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+INHA,Matrisome-associated,Secreted Factors,1.32526156858699,0.233891904761904,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+INSL3,Matrisome-associated,Secreted Factors,1.09040454111068,0.291014722222222,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ITIH4,Matrisome-associated,ECM Regulators,1.00600659210454,0.0288292857142851,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+KAZALD1,Matrisome-associated,ECM Regulators,3.23801225938988,0.148248611111111,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+LAMA5,Core matrisome,ECM Glycoproteins,0.892364006481074,1.86875285714286,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+LAMB1,Core matrisome,ECM Glycoproteins,0.110844106264269,5.05916119047619,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+LEFTY1,Matrisome-associated,Secreted Factors,1.32526156858699,0.222813214285714,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+LGI1,Core matrisome,ECM Glycoproteins,2.13356749870662,0.257737857142857,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+LOXL1,Matrisome-associated,ECM Regulators,0.664532037585347,2.73305988095238,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+LTBP4,Core matrisome,ECM Glycoproteins,2.70530940669155,0.293335297619048,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MASP2,Matrisome-associated,ECM Regulators,1.32526156858699,0.108731388888889,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MEGF10,Matrisome-associated,Secreted Factors,3.70556495401716,0.123651904761905,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MEGF11,Matrisome-associated,Secreted Factors,1.52718493336165,0.0509805158730163,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MFAP5,Core matrisome,ECM Glycoproteins,0.988195034642636,1.02306742063492,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+MMP11,Matrisome-associated,ECM Regulators,2.84376750589592,0.069180238095238,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MMP15,Matrisome-associated,ECM Regulators,3.44574198207745,0.635659880952382,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MMP16,Matrisome-associated,ECM Regulators,5.15514254888955,0.145092952380952,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MMP23A,Matrisome-associated,ECM Regulators,1.32526156858699,0.652064761904762,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MMP23B,Matrisome-associated,ECM Regulators,7.92066101153358,0.652064761904762,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MMP24,Matrisome-associated,ECM Regulators,4.05292784953322,0.20109888888889,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MMRN1,Core matrisome,ECM Glycoproteins,3.38005679270854,0.192938333333333,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MUC15,Matrisome-associated,ECM-affiliated Proteins,2.13356749870662,0.735915773809523,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+MXRA5,Core matrisome,ECM Glycoproteins,0.754102704884611,3.93736630952381,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+NELL1,Core matrisome,ECM Glycoproteins,7.17041983208751,0.607215773809523,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+NELL2,Core matrisome,ECM Glycoproteins,8.71090735518123,0.625349761904762,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+NPNT,Core matrisome,ECM Glycoproteins,5.19359361702427,0.647574761904761,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+NRG2,Matrisome-associated,Secreted Factors,3.66332405485239,0.994547341269842,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+NRG4,Matrisome-associated,Secreted Factors,1.09040454111068,0.702508928571429,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+NTNG1,Core matrisome,ECM Glycoproteins,3.51652691338182,0.918219970238095,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+OGFOD2,Matrisome-associated,ECM Regulators,1.94517157179024,0.241652103174603,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+OMD,Core matrisome,Proteoglycans,3.09236234728404,0.0357688690476192,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+PAPPA2,Matrisome-associated,ECM Regulators,1.11400995312219,0.150501309523809,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+PDGFA,Matrisome-associated,Secreted Factors,1.43532555923567,0.355676845238095,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+PLAC8,Matrisome-associated,ECM-affiliated Proteins,2.13356749870662,0.693517976190476,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+PLXDC1,Matrisome-associated,ECM-affiliated Proteins,3.62729140386432,0.239430753968254,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+PLXNA2,Matrisome-associated,ECM-affiliated Proteins,4.55990456965838,0.650706865079366,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+PLXNA3,Matrisome-associated,ECM-affiliated Proteins,1.07789953703445,0.104689404761905,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+PMF1,Core matrisome,ECM Glycoproteins,1.66606408889906,0.593409166666667,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+PTN,Matrisome-associated,Secreted Factors,1.65747262958293,0.577651547619047,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+PXDNL,Core matrisome,ECM Glycoproteins,1.09040454111068,0.757741071428572,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+RLF,Matrisome-associated,Secreted Factors,2.14091978315584,0.578948571428571,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+RSPO2,Core matrisome,ECM Glycoproteins,2.81211467286843,0.556417976190477,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+RSPO3,Core matrisome,ECM Glycoproteins,2.01777550415562,0.259802380952381,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SCUBE2,Matrisome-associated,Secreted Factors,3.80814833685319,0.452844285714285,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SDC1,Matrisome-associated,ECM-affiliated Proteins,2.28418897801188,0.501887202380955,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SEMA3B,Matrisome-associated,ECM-affiliated Proteins,2.50763140731358,0.367903452380953,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SEMA3D,Matrisome-associated,ECM-affiliated Proteins,4.44716345336123,0.806218452380952,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SEMA3F,Matrisome-associated,ECM-affiliated Proteins,5.50527495027661,0.832828253968255,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SEMA3G,Matrisome-associated,ECM-affiliated Proteins,3.09236234728404,0.256546904761905,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SEMA4A,Matrisome-associated,ECM-affiliated Proteins,2.41321185298442,0.704158273809523,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SEMA4C,Matrisome-associated,ECM-affiliated Proteins,1.99421929626388,0.470835000000001,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SEMA4D,Matrisome-associated,ECM-affiliated Proteins,1.39014027393478,0.233559464285714,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SEMA4G,Matrisome-associated,ECM-affiliated Proteins,2.46397535747127,0.396096547619047,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SEMA5B,Matrisome-associated,ECM-affiliated Proteins,4.16511284394257,0.142924404761906,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SEMA6B,Matrisome-associated,ECM-affiliated Proteins,2.04898469100748,0.0309500396825388,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SERPINF2,Matrisome-associated,ECM Regulators,1.84406541373861,0.353615714285715,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SFRP2,Matrisome-associated,Secreted Factors,5.44421562209631,0.70744875,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SFRP5,Matrisome-associated,Secreted Factors,1.86200319244629,0.00594845238095143,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SLIT1,Core matrisome,ECM Glycoproteins,4.28138991566643,0.508777321428573,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SMOC2,Core matrisome,ECM Glycoproteins,7.35756102860133,0.923946071428572,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SNED1,Core matrisome,ECM Glycoproteins,1.68059007165453,0.179272976190477,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SPARC,Core matrisome,ECM Glycoproteins,0.386739487747412,3.80232547619048,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+SPOCK2,Core matrisome,Proteoglycans,2.95903270283505,0.7063,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SPOCK3,Core matrisome,Proteoglycans,7.58389521848141,0.410408541666667,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+SRPX,Core matrisome,ECM Glycoproteins,0.993600718189221,1.40882595238095,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+TGFB3,Matrisome-associated,Secreted Factors,3.41542103279912,0.392912023809523,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+THBS3,Core matrisome,ECM Glycoproteins,0.820874316828334,1.54275678571428,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+THBS4,Core matrisome,ECM Glycoproteins,1.78337294532861,0.500387976190477,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+THPO,Matrisome-associated,Secreted Factors,1.7042853510016,0.002541388888889,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+TIMP3,Matrisome-associated,ECM Regulators,1.25258321719594,0.79145380952381,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+TINAGL1,Core matrisome,ECM Glycoproteins,3.48521265541112,0.639928928571429,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+TLL1,Matrisome-associated,ECM Regulators,2.36202197585667,0.623255654761905,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+TLL2,Matrisome-associated,ECM Regulators,4.19507243680289,0.127687222222223,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+TNFSF10,Matrisome-associated,Secreted Factors,2.60038038239031,0.546891984126985,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+TNN,Core matrisome,ECM Glycoproteins,2.46397535747127,0.37078369047619,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+TNXB,Core matrisome,ECM Glycoproteins,1.27535362236464,0.163947936507937,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+VCAN,Core matrisome,Proteoglycans,1.85462544195321,0.370235547619047,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+VIP,Matrisome-associated,ECM Regulators,3.70556495401716,0.55045,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+VIT,Core matrisome,ECM Glycoproteins,3.32692542152245,0.95716630952381,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+VTN,Core matrisome,ECM Glycoproteins,1.32526156858699,0.269992142857141,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+VWA1,Core matrisome,ECM Glycoproteins,4.72677926550697,0.284559190476191,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+VWF,Core matrisome,ECM Glycoproteins,3.85557799331026,0.737524047619049,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+WFIKKN2,Matrisome-associated,Secreted Factors,2.64852089930037,0.366559285714286,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+WNT16,Matrisome-associated,Secreted Factors,2.36202197585667,0.567536964285715,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+WNT2,Matrisome-associated,Secreted Factors,0.389048553558645,2.52643869047619,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,TRUE,1,Two-dataset directional support
+WNT4,Matrisome-associated,Secreted Factors,2.36202197585667,0.817761904761904,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+WNT6,Matrisome-associated,Secreted Factors,3.32692542152245,0.636070208333333,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+WNT9B,Matrisome-associated,Secreted Factors,2.81211467286843,0.0830542857142857,TRUE,TRUE,2,TRUE,TRUE,2,TRUE,FALSE,1,Two-dataset directional support
+ADAM20,Matrisome-associated,ECM Regulators,0.46094778885055,0.204204940476189,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+ADAM21,Matrisome-associated,ECM Regulators,0.809736760388033,0.0250444047619043,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+ADAM22,Matrisome-associated,ECM Regulators,0.818625536169733,0.684818303571428,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+ADAM23,Matrisome-associated,ECM Regulators,0.707684962358956,0.537548630952381,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+ADAM33,Matrisome-associated,ECM Regulators,0.424557526134175,0.30526875,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+ADAMDEC1,Matrisome-associated,ECM Regulators,0.46094778885055,0.0318972619047613,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+ADAMTS6,Matrisome-associated,ECM Regulators,0.763954379360437,0.890560992063492,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+AGRN,Core matrisome,ECM Glycoproteins,0.0980102907692229,0.515971011904763,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+ANGPTL7,Matrisome-associated,Secreted Factors,0.809736760388033,0.483845714285715,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+BCAN,Core matrisome,Proteoglycans,0.330458409787563,0.433093809523809,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+BMP4,Matrisome-associated,Secreted Factors,0.231106116609011,0.832908928571428,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+C17orf58,Matrisome-associated,ECM Regulators,0.0674710276807913,0.240052380952381,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+CCL27,Matrisome-associated,Secreted Factors,0.195711394291312,0.0357279761904756,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+CILP,Core matrisome,ECM Glycoproteins,0.94318363412319,0.106828928571428,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+CLC,Matrisome-associated,ECM-affiliated Proteins,0.46094778885055,0.0604922619047628,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+CLEC4F,Matrisome-associated,ECM-affiliated Proteins,0.521549256413963,0.748075952380953,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+COLEC11,Matrisome-associated,ECM-affiliated Proteins,0.483807277085091,0.245810119047619,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+CRELD1,Core matrisome,ECM Glycoproteins,0.762283260218907,0.409971190476191,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+CRISPLD2,Core matrisome,ECM Glycoproteins,0.394473031293354,0.277164285714285,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+CSH2,Matrisome-associated,Secreted Factors,0.46094778885055,0.0975411666666668,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+CSPG4,Matrisome-associated,ECM-affiliated Proteins,0.355458699292311,0.589043392857143,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+CSTL1,Matrisome-associated,ECM Regulators,0.46094778885055,0.171296666666667,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+EMILIN1,Core matrisome,ECM Glycoproteins,0.221986059652589,0.56510619047619,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+FGF17,Matrisome-associated,Secreted Factors,0.809736760388033,0.314729285714287,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+FGF20,Matrisome-associated,Secreted Factors,0.46094778885055,0.745141666666666,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+FREM3,Matrisome-associated,ECM-affiliated Proteins,0.809736760388033,0.787201666666666,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+GDNF,Matrisome-associated,Secreted Factors,0.809736760388033,0.433375416666666,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+GPC1,Matrisome-associated,ECM-affiliated Proteins,0.385341184704129,0.353474642857142,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+GPC4,Matrisome-associated,ECM-affiliated Proteins,0.996233993779955,0.528243273809522,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+HCFC1,Matrisome-associated,Secreted Factors,0.388067337985229,0.255344365079365,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+HMCN1,Core matrisome,ECM Glycoproteins,0.575344155699809,0.6833075,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+HMCN2,Core matrisome,ECM Glycoproteins,0.46094778885055,0.156472113095239,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+IGFALS,Core matrisome,ECM Glycoproteins,0.46094778885055,0.132479404761904,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+IL16,Matrisome-associated,Secreted Factors,0.647694529423763,0.093450634920635,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+IL17D,Matrisome-associated,Secreted Factors,0.787175329884353,0.891586785714286,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+IL4,Matrisome-associated,Secreted Factors,0.46094778885055,0.399519642857143,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+IMPG1,Core matrisome,Proteoglycans,0.46094778885055,0.379919285714286,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+INHBE,Matrisome-associated,Secreted Factors,0.111092763045742,0.00726154761904851,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+INSL5,Matrisome-associated,Secreted Factors,0.46094778885055,0.364930238095238,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+ITIH1,Matrisome-associated,ECM Regulators,0.46094778885055,0.691252976190476,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+ITLN1,Matrisome-associated,ECM-affiliated Proteins,0.46094778885055,0.0387007142857136,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+LAMB4,Core matrisome,ECM Glycoproteins,0.809736760388033,0.234461230158731,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+LEFTY2,Matrisome-associated,Secreted Factors,0.809736760388033,0.189185833333332,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+LGALS7,Matrisome-associated,ECM-affiliated Proteins,0.711236202490268,0.439232976190477,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+LTBP3,Core matrisome,ECM Glycoproteins,0.962281238776404,0.340752698412699,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+MATN2,Core matrisome,ECM Glycoproteins,0.211170883771505,0.289404523809524,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+MATN3,Core matrisome,ECM Glycoproteins,0.46094778885055,0.546615,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+MEGF8,Matrisome-associated,Secreted Factors,0.75974055749259,0.817059940476191,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+MEGF9,Matrisome-associated,Secreted Factors,0.187815935818608,0.84797369047619,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+MFAP4,Core matrisome,ECM Glycoproteins,0.937042374023301,0.651359285714285,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+MIF,Matrisome-associated,Secreted Factors,0.249278254816875,0.208710714285715,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+MUC2,Matrisome-associated,ECM-affiliated Proteins,0.46094778885055,0.0568953571428574,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+NID1,Core matrisome,ECM Glycoproteins,0.0152237189408921,0.629281468253969,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+PAPLN,Core matrisome,ECM Glycoproteins,0.711236202490268,0.84394505952381,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+PCOLCE,Core matrisome,ECM Glycoproteins,0.898628192752203,0.950554642857143,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+PLXNA1,Matrisome-associated,ECM-affiliated Proteins,0.0226334657995656,0.169323095238095,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+PLXNB1,Matrisome-associated,ECM-affiliated Proteins,0.994851802632146,0.187053392857144,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+PLXND1,Matrisome-associated,ECM-affiliated Proteins,0.715260725093623,0.769952222222223,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+POMZP3,Core matrisome,ECM Glycoproteins,0.0402690973671883,0.0435302976190464,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+REG4,Matrisome-associated,ECM-affiliated Proteins,0.46094778885055,0.265319007936508,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+SDC3,Matrisome-associated,ECM-affiliated Proteins,0.537748480856905,0.0262922023809526,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+SEMA3A,Matrisome-associated,ECM-affiliated Proteins,0.259385072110205,0.999452261904762,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+SEMA4F,Matrisome-associated,ECM-affiliated Proteins,0.149929521685978,0.32494246031746,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+SEMA6D,Matrisome-associated,ECM-affiliated Proteins,0.84937143809674,0.186336619047619,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+SFTPB,Matrisome-associated,ECM-affiliated Proteins,0.913159567264925,0.0464620238095232,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+VEGFB,Matrisome-associated,Secreted Factors,0.934241866987541,0.654996904761905,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+WNT2B,Matrisome-associated,Secreted Factors,0.00697864037939094,0.0604117559523809,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+XCL1,Matrisome-associated,Secreted Factors,0.809736760388033,0.15680757936508,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support
+ZP3,Core matrisome,ECM Glycoproteins,0.219488885250458,0.114150952380953,TRUE,TRUE,2,TRUE,TRUE,2,FALSE,FALSE,0,Two-dataset directional support

@@ -1,0 +1,4 @@
+Dataset	Stage	Tissue	Data_type	Purpose
+GSE86904	Fetal_vs_Adult	Prostate_epithelium	Microarray	Developmental_ECM
+GSE25018	Fetal_vs_Adult_Cancer_stroma	Prostate_stroma	Tag-seq	Developmental_stromal_ECM
+TCGA-PRAD	Primary_cancer	Prostate	RNA-seq	TPT1_and_cancer_ECM

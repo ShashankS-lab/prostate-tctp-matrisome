@@ -1,0 +1,8 @@
+"category","subcategory","ID","Description","GeneRatio","BgRatio","pvalue","p.adjust","qvalue","geneID","Count"
+"Environmental Information Processing","Signaling molecules and interaction","hsa04512","ECM-receptor interaction","4/6","56/605",0.000863689251686433,0.00892795549593336,0.00522102660580898,"1280/7058/7059/1277",4
+"Cellular Processes","Cellular community - eukaryotes","hsa04510","Focal adhesion","4/6","58/605",0.000991995055103706,0.00892795549593336,0.00522102660580898,"1280/7058/7059/1277",4
+NA,NA,"hsa04518","Integrin signaling","4/6","69/605",0.00195823216529248,0.0117493929917549,0.00687099005365782,"1280/7058/7059/1277",4
+"Human Diseases","Infectious disease: viral","hsa05165","Human papillomavirus infection","4/6","84/605",0.00418242597614274,0.0188209168926424,0.0110063841477441,"1280/7058/7059/1277",4
+NA,NA,"hsa04820","Cytoskeleton in muscle cells","3/6","50/605",0.00891138711286949,0.0320809936063302,0.0187608149744621,"7058/7059/1277",3
+"Human Diseases","Infectious disease: parasitic","hsa05144","Malaria","2/6","21/605",0.0158398170605192,0.046281752174641,0.0270653521489129,"7058/7059",2
+"Environmental Information Processing","Signal transduction","hsa04151","PI3K-Akt signaling pathway","4/6","124/605",0.0179984591790271,0.046281752174641,0.0270653521489129,"1280/7058/7059/1277",4
